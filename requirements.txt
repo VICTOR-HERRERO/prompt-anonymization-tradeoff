@@ -1,0 +1,35 @@
+# Dependencias del TFM: anonimización de prompts para LLMs
+# Probado con Python 3.10-3.12. Instalar con: pip install -r requirements.txt
+
+# Detección y anonimización de PII
+presidio-analyzer>=2.2
+presidio-anonymizer>=2.2
+spacy>=3.7,<4.0
+
+# Generación del corpus sintético y de entidades ficticias (Estrategia C)
+faker>=24.0
+
+# Datos y estadística
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+
+# Utility Score (embeddings multilingües); torch lo instala sentence-transformers,
+# pero se lista porque src/anonimizar.py lo importa directamente
+sentence-transformers>=2.6
+torch>=2.0
+
+# Experimento adversarial (H3): cliente de Ollama
+ollama>=0.3
+
+# Figuras
+matplotlib>=3.7
+seaborn>=0.13
+
+# ---------------------------------------------------------------------------
+# Recursos que NO se instalan con pip (ver README, apartado Instalación):
+#   - Modelo spaCy en español:  python -m spacy download es_core_news_lg
+#   - LLM atacante (Ollama):    ollama pull llama3.1:8b
+#   - El modelo de embeddings paraphrase-multilingual-MiniLM-L12-v2 se
+#     descarga solo la primera vez que se ejecuta src/pipeline_tfm.py.
+# ---------------------------------------------------------------------------
