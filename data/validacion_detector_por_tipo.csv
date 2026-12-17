@@ -1,0 +1,6 @@
+tipo_entidad,recall,n_tp,n_fn
+EMAIL,1.0,200,0
+ID_CARD,1.0,106,0
+LOCATION,1.0,163,0
+ORG,0.4351,57,74
+PERSON,0.775,155,45

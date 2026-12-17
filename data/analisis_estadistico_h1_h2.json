@@ -1,0 +1,151 @@
+{
+  "H1": {
+    "hipotesis": "H1",
+    "enunciado": "La síntesis de entidades ficticias preserva mayor utilidad semántica que la sustitución por placeholders, con privacidad estadísticamente comparable.",
+    "tests": {
+      "US": {
+        "metrica": "US",
+        "comparacion": "C vs B",
+        "estadistico": 8666.0,
+        "p_valor": 0.091274,
+        "significativo": false,
+        "media_a": 0.7181,
+        "media_b": 0.7075,
+        "tamano_efecto_r": 0.1194,
+        "direccion": "Sin diferencia significativa"
+      },
+      "PS": {
+        "metrica": "PS",
+        "comparacion": "C vs B",
+        "estadistico": 41.0,
+        "p_valor": 0.0,
+        "significativo": true,
+        "media_a": 0.998,
+        "media_b": 0.881,
+        "tamano_efecto_r": 0.5615,
+        "direccion": "C > B"
+      },
+      "PAU": {
+        "metrica": "PAU",
+        "comparacion": "C vs B",
+        "estadistico": 175.5,
+        "p_valor": 0.0,
+        "significativo": true,
+        "media_a": 0.9022,
+        "media_b": 0.8296,
+        "tamano_efecto_r": 0.5615,
+        "direccion": "C > B"
+      }
+    },
+    "conclusion": "H1 CONFIRMADA PARCIALMENTE: C no sacrifica privacidad respecto a B, pero la diferencia de utilidad no alcanza significación estadística global. El análisis por dominio puede revelar confirmación en subconjuntos."
+  },
+  "H2": {
+    "hipotesis": "H2",
+    "enunciado": "El dominio médico presenta el trade-off privacidad/utilidad más severo de los cuatro dominios analizados.",
+    "kruskal_wallis": {
+      "estadistico": 98.8025,
+      "p_valor": 0.0,
+      "significativo": true
+    },
+    "medias_tradeoff_por_dominio": {
+      "Médico": 0.2837,
+      "RRHH": 0.2507,
+      "Legal": 0.198,
+      "Financiero": 0.0406
+    },
+    "dominio_max_tradeoff": "Médico",
+    "comparaciones_posthoc_medico": [
+      {
+        "comparacion": "Médico vs Financiero",
+        "estadistico_U": 23340.5,
+        "p_valor": 0.0,
+        "p_valor_bonferroni": 0.0,
+        "significativo_corregido": true,
+        "media_medico": 0.2837,
+        "media_otro": 0.0406
+      },
+      {
+        "comparacion": "Médico vs RRHH",
+        "estadistico_U": 11569.0,
+        "p_valor": 0.459235,
+        "p_valor_bonferroni": 1.0,
+        "significativo_corregido": false,
+        "media_medico": 0.2837,
+        "media_otro": 0.2507
+      },
+      {
+        "comparacion": "Médico vs Legal",
+        "estadistico_U": 18775.0,
+        "p_valor": 0.0,
+        "p_valor_bonferroni": 0.0,
+        "significativo_corregido": true,
+        "media_medico": 0.2837,
+        "media_otro": 0.198
+      }
+    ],
+    "alpha_bonferroni": 0.0167,
+    "conclusion": "H2 CONFIRMADA: El dominio médico presenta el trade-off más severo y la diferencia es estadísticamente significativa respecto a al menos un dominio alternativo tras corrección de Bonferroni."
+  },
+  "H1_por_dominio": [
+    {
+      "metrica": "US",
+      "comparacion": "C vs B",
+      "estadistico": 133.0,
+      "p_valor": 0.0,
+      "significativo": true,
+      "media_a": 0.6943,
+      "media_b": 0.7954,
+      "tamano_efecto_r": 0.738,
+      "direccion": "B > C",
+      "dominio": "Financiero",
+      "media_C_US": 0.6943,
+      "media_B_US": 0.7954,
+      "h1_confirmada_en_dominio": false
+    },
+    {
+      "metrica": "US",
+      "comparacion": "C vs B",
+      "estadistico": 460.0,
+      "p_valor": 0.52357,
+      "significativo": false,
+      "media_a": 0.6882,
+      "media_b": 0.6942,
+      "tamano_efecto_r": 0.0951,
+      "direccion": "Sin diferencia significativa",
+      "dominio": "Legal",
+      "media_C_US": 0.6882,
+      "media_B_US": 0.6942,
+      "h1_confirmada_en_dominio": false
+    },
+    {
+      "metrica": "US",
+      "comparacion": "C vs B",
+      "estadistico": 49.0,
+      "p_valor": 0.0,
+      "significativo": true,
+      "media_a": 0.7547,
+      "media_b": 0.683,
+      "tamano_efecto_r": 0.8339,
+      "direccion": "C > B",
+      "dominio": "Médico",
+      "media_C_US": 0.7547,
+      "media_B_US": 0.683,
+      "h1_confirmada_en_dominio": true
+    },
+    {
+      "metrica": "US",
+      "comparacion": "C vs B",
+      "estadistico": 159.0,
+      "p_valor": 0.002992,
+      "significativo": true,
+      "media_a": 0.7178,
+      "media_b": 0.653,
+      "tamano_efecto_r": 0.488,
+      "direccion": "C > B",
+      "dominio": "RRHH",
+      "media_C_US": 0.7178,
+      "media_B_US": 0.653,
+      "h1_confirmada_en_dominio": true
+    }
+  ]
+}

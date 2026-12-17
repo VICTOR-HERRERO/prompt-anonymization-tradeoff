@@ -1,0 +1,5051 @@
+[
+  {
+    "id": 0,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Juan José Lerma Somoza"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "19523619T"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Teruel"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "remigio82@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 1,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Araceli Salmerón Escribano"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "69134153V"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Málaga"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "agudojenny@example.net"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "agudojenny@example.net"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 2,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Renato Martí-Artigas"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "08690515B"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "La Coruña"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "basenjo@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 3,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Tarragona"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "pazosnarciso@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Marisol Castillo Español S.L.N.E"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Salud Martinez Herranz"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Marcelo Coll-Revilla"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "42857519D"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Granada"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "qvergara@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 5,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ricarda Mata Jódar"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "82587478K"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "utorrecilla@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Alimentación Ibérica S.L."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Chuy Angulo Becerra"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "54779250N"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Teruel"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "jose-luisprado@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 7,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Anna Redondo Iniesta"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "52434943A"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Guadalajara"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "fgalvan@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 8,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Hilario Cruz Feijoo Ramón"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "45586244Z"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Almería"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "moraprudencio@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 9,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Moreno Carpio Pozuelo"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Guipúzcoa"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "gsegura@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Paulina Quero Navas S.Com."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Bernabé Abascal Guzmán"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "25424795C"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Jaén"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "amoraroca@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 11,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Huelva"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "hipolitoandres@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Paula Sancho-Bermudez"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Guitart y Cerdá S.L."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Santa Cruz de Tenerife"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "miguelabosch@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Azucena Manjón Capdevila"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Construcción Marti y asociados S.Coop."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Sabina Rodríguez"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "17311505A"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Sevilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "osoriosebastian@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 14,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Norberto Peral Tena"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "79257873B"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "gverdu@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Supermercados Sureda y asociados S.A."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 15,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Alejandra Guitart Cañas"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "49945993K"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "León"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "isidoro92@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 16,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Carlota Elías López"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "11305890X"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "arnausalome@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Maxi Feliu Alvarado S.L."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 17,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Pelayo Báez"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "58531429V"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Alicante"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "ufernandez@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 18,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Octavia Zamora Barrio"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "47079682Q"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "hildaestevez@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Perla Guitart Mancebo S.A."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ceferino Pellicer Escudero"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Alicante"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "modesto19@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Fábrica Rocamora S.Com."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Borja Mateos Falcón"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Vizcaya"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "candido48@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Mulet y asociados S.A."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Albacete"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "tamara39@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Anglada y González S.L.N.E"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "gonzález s.l.n.e. notificar"
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Federico Anguita Moles"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Manuela Barranco"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "23157302M"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "wluna@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Alvarado y Calderón S.Com."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "calderón s.com.."
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 23,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Eugenio Cano Balaguer"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "69715862X"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Asturias"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "anselma75@example.com"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "anselma75@example.com."
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 24,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Isaura Pedraza"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "31436588G"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Córdoba"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "mazaalma@example.org"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "mazaalma@example.org"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 25,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Burgos"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "vmerino@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "León Calatayud Alemany"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Mora y Gámez S.A."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Tarragona"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "macariopavon@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Eduardo Díez Prado S.L.L."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Leocadia Galán Santos"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Carina Duque"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "05363253K"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Ceuta"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "pvicens@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 28,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Valero Alfredo Falcó Pinilla"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Melilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "marcelino51@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Hermanos Peinado S.Com."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Cantabria"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "roselloxiomara@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Amarilis Alcaraz Ribes"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Industrias Española S.Coop."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Feliciana Porta Albero"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "17534919H"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Girona"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "anunciacion86@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 31,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "María Dolores Ramón Alegre"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "39261281M"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "casarestito@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Talleres WDDU S.Com."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Rita Izaguirre Pino"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "07649315K"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Asturias"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "hrecio@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 33,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Desiderio Sandoval Calvo"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "99650107P"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "jesusgarmendia@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Desarrollo Mateo & Asociados S.C.P"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Anastasio Montes Cifuentes"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "94109830V"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Huelva"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "toledoandres@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 35,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ester Giralt"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Tarragona"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "vacosta@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Infraestructuras Ibérica S.C.P"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ester Aragón Colom"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "23396180M"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Jaén"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "blanca66@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 37,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Pascuala Roura-Manzanares"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "69587936X"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Almería"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "amor59@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 38,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Córdoba"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "german33@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Varela y asociados S.Coop."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Visitación Lucía Tomas Manjón"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Juan Manuel Enríquez"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "02821399N"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Cáceres"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "sedanoignacia@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 40,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ernesto Jose Ignacio Gelabert Carreño"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "73297531G"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Madrid"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "modestaarias@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 41,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Verónica Matilde Ibáñez Gallart"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "23559756M"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "lgimenez@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Carreño y Quiroga S.Coop."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "quiroga s.coop.."
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 42,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "José María Hierro"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Las Palmas"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "pascualsusana@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Gras y Cases S.Com."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Fermín Tenorio Clavero"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "90775030X"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "leiregomis@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Hnos Mir S.L.N.E"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 44,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Almería"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "adan73@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "María Fernanda Amaya Soria S.L.L."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Nicanor Blanes"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "José Mari Daniel Roda Bermúdez"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "02789510R"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "jose-luis54@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Melero y asociados S.A."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 46,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Elpidio Albero Viña"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "60504812T"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "hblanca@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Manufacturas del Noroeste S.L.N.E"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 47,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Lola Barrios Pozuelo"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "32905198H"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Navarra"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "aquintana@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 48,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Lina Ferrer"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "36617045X"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Jaén"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "lourdesarino@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 49,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ignacia Valera Ledesma"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "78122363B"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "fusterivan@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Manjón & Asociados S.L.N.E"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ligia Pelayo Lucena"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "91509853Y"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Almería"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "loretonogues@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 51,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Zaragoza"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "vivianavillalonga@example.org"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "vivianavillalonga@example.org"
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Dani Mayo Real"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Transportes Integrales S.C.P"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Segovia"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "apolinar92@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Múgica y Navarrete S.Com."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "navarrete s.com.."
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Heraclio Oliver"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Enrique Ferrández Alemany"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Cantabria"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "sevezaragoza@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Llamas & Asociados S.Com."
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Baleares"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "bmontero@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Samu Casemiro Bello Carranza"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Transportes Gisbert S.Coop."
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Gaspar Bas Cano"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Madrid"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "gracielaromero@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Mireia Benítez Valdés S.Com."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 56,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Lupita Roselló Mendoza"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "63701378A"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Murcia"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "qcarbo@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 57,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Salamanca"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "lourdes33@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Felicidad Leonor Quintana Viñas"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Soto & Asociados S.L."
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Alicante"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "jagustin@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Paloma Caro"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Industrias EK S.A."
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Calista Vicente Poza"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "35128860V"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "bertosoriano@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Alimentación QB S.Com."
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Rosalía Andres Guillen"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Málaga"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "barriostatiana@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Promociones PVLM S.L."
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Gaspar Ponce Hervás"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "La Rioja"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "mamores@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Fábrica Soriano S.L.N.E"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Almería"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "felixoliveras@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Miguel Ángel Sandoval-Saavedra"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Fábrica IEK S.A."
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Armando Leocadio Bueno Pagès"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Madrid"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "lozanoangelina@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Baltasar Quirós Cabrero S.Com."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 64,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Pánfilo Prat Portero"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "05447034J"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "qfolch@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Suministros QY S.C.P"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Jose Manuel de Cabeza"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Cantabria"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "canorufino@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Armida Carvajal Santamaria S.A.U"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Gastón Roselló Cazorla"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Alicante"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "prudencioosuna@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Construcción del Noroeste S.L.N.E"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 67,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Lucho Alarcón-Perales"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "71927342V"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Sevilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "renefrancisco@example.com"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "71927342v"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 68,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Marcos Cabeza"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "12992950C"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "linaparejo@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Instalaciones del Sur S.A."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 69,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Bruno Arrieta Aparicio"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "86460852B"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "herviapaulina@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Morera y Cerdán S.Coop."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "cerdán s.coop.."
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 70,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Sebastian Ovidio Seco Ramis"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Segovia"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "colomerdani@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Suministros LWV S.Coop."
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ani Martorell-Castillo"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "34487492G"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Lleida"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "wriera@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 72,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Noelia Eloísa Hervia Cabezas"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "07441440C"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "fberrocal@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Restauración GCRR S.L.N.E"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "ID_CARD",
+        "valor": "11864852A"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "isaac49@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Familia Roselló S.A.U"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Cruz Seguí-Solana"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Germán Estevez"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Valencia"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "merchetamayo@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Comercializadora Collado S.Com."
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Soria"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "gracianotorrijos@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Chacón y Tormo S.A."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Julia de Ferrándiz"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Sabina Benet-Montero"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Barcelona"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "maestrealfredo@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Promociones RG S.Com."
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Trinidad Lorenzo Duarte"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "23781694Q"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Toledo"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "felipemir@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 78,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Salud Martinez Barros"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "16496177W"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "vacosta@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Lluch & Asociados S.L."
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Baleares"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "taboadaguillermo@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Ángel Real Benet S.L."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Mateo Luciano Clemente Ávila"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Sonia Iñiguez Bolaños"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "89637877T"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "eliasantunez@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Hnos Doménech S.L."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 81,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Segovia"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "fvalverde@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Asdrubal Belmonte Adán S.A."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "fvalverde@example.net"
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Eligia Bernarda Escrivá Aroca"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Castellón"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "gbustos@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Zaida Porcel Benavente S.Com."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "gbustos@example.net"
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Chus Perea-Ledesma"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Óscar Ramos Patiño"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "99793436R"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Las Palmas"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "pcastells@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 84,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Almería"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "maria-doloreshierro@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Pombo y Alberola S.Coop."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "alberola s.coop.."
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Felipa Rozas Artigas"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Virginia Benítez"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "52046961P"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Melilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "conradojimenez@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 86,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Arsenio del Caro"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Las Palmas"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "leonardo00@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Amor & Asociados S.L."
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Estrella Gracia Abellán"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "05880197V"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Santa Cruz de Tenerife"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "cruzcorbacho@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 88,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Celestino Yáñez Naranjo"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Tarragona"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "gracianamacias@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Tecnologías Morán S.A."
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ángel Bello Izquierdo"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "69383540S"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Toledo"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "solivares@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 90,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Aureliano Perelló Alcántara"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Burgos"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "talegre@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Grupo Borrego S.A."
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Teruel"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "martinfatima@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Hnos Reguera S.Com."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Pascual Ochoa Ibáñez"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Isidora Gilabert"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Zaragoza"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "odalys50@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Epifanio Cifuentes Luque S.A.D"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 93,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Cáceres"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "godofredoherrera@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Inmaculada Pelayo-Escamilla"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Consultoría Alvarado S.A."
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Santa Cruz de Tenerife"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "francisco-javierfiol@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Barros y asociados S.C.P"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Hortensia Rodriguez Escribano"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Zaragoza"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "cruzelodia@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Germán Vizcaíno Rebollo"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Suministros Internacionales S.A."
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Liliana Hernando Vizcaíno"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Huelva"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "monrealaristides@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Amigó & Asociados S.L.N.E"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Melilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "cleto97@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Estrella del Cabo"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Servicios Avanzadas S.L."
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Sevilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "revillapacifica@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Adán Lobato Calvo S.Com."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Juan José Ródenas"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Bautista Simó Rosado"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "32409778H"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Málaga"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "pepe66@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 100,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Malena Segovia Villalobos"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "20994288A"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "pacifica44@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Consultoría Gomila S.Coop."
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Fabiana Cadenas Juárez"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "86799389B"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Las Palmas"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "victorpoza@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 102,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Josep Pintor Dávila"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "70673330B"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Santa Cruz de Tenerife"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "natanael30@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 103,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Juanita Viana Vendrell"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "88109521V"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "casanovamarcos@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Soluciones Sans y asociados S.Coop."
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Juanita Conde Ferreras"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "89705186B"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "abril10@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Aránzazu Prat Múgica S.Com."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 105,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Rodrigo del Casanovas"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "81014916S"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Almería"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "verdubienvenida@example.org"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "verdubienvenida@example.org"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 106,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Málaga"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "gmoll@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Che de Jover"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Grupo Oliver S.L."
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Melilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "vvalle@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Despacho Bertrán S.L."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Luciana Araujo Gómez"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Wilfredo Prada Padilla"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "45426135P"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "shervia@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Amada Barco Pla S.L.N.E"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 109,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Marisela Moll-Manzanares"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Segovia"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "pablo05@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Vazquez y Pinto S.L.N.E"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 110,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Ceuta"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "yferrera@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Edelmiro Varela Cobo"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Comercializadora Serrano S.Coop."
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Madrid"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "ncorral@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Figuerola y Vaquero S.L."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "vaquero"
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Victoriano Gonzalo Escribano Valderrama"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Bruno Aragón"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "83933687V"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Cantabria"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "marcela96@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 113,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Dionisio Zorrilla"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "53050267P"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Cuenca"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "vcarreras@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 114,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Mercedes Yuste Parejo"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "38768510D"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Melilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "puertamatilde@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 115,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Diego Batalla"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "47532969L"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "yluna@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Perez & Asociados S.L.L."
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Evangelina de Ureña"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "17959106Q"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "ainara23@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Alimentación Bernal S.L."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 117,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Lino Larrañaga Barros"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "81699838C"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Guipúzcoa"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "guillenchus@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 118,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Enrique Lozano"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "22361770C"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Álava"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "mvalderrama@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 119,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Ciudad"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "mirta07@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Cañizares y Escamilla S.A."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "escamilla s.a.."
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "mirta07@example.com"
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Nicolasa Mariño Antúnez"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Celestino Sebastián Arce"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "79417731L"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "judith94@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Finanzas Noguera S.Coop."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 121,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Manuel del Abascal"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "69333725H"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "moratareynaldo@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Inocencio Sanmiguel Gomis S.L.N.E"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 122,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "José Manuel Bilbao Moreno"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "73171923E"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "mateocandida@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Dora Morcillo Llabrés S.Com."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "mateocandida@example.com"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 123,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Pelayo Velázquez Morales"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Cantabria"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "valentinaoliveras@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Finanzas Ibéricos S.Com."
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Felicia Mateos Carrillo"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "30339139T"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "bertabalaguer@example.net"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "bertabalaguer@example.net"
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Farmaceútica MDY S.L.N.E"
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Natanael Moisés Larrañaga Carpio"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Zaragoza"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "crescenciafiol@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Urbano Isern Aguilar S.A."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 126,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Pontevedra"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "ealvarado@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Hermanos Garriga S.L."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Marisela Bernarda Huertas Bou"
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Cuenca"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "mpi@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Tur y asociados S.Com."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Nazario de Macias"
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Soria"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "chavesamilcar@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Eulalia Orozco"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Suministros QDM S.Com."
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Álava"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "joaquinagaray@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Hnos Alcázar S.L."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "joaquinagaray@example.net"
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Loida Trillo"
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Filomena Campos Garcés"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "06704252M"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Soria"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "valencianotoni@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 131,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ismael Castañeda Alberola"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "99039765V"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Melilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "julian14@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 132,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Sevilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "edelmiraizaguirre@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Diana Boix Rojas S.L.L."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Natanael Moreno Lastra"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Florencia Benavides Rey"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "41673525D"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "acarrillo@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Desarrollo Catalá y asociados S.L.U."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "acarrillo@example.org"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 134,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Iván Valera Ferreras"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "95632019C"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Granada"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "franciscoraquel@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 135,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Narciso Elías Sáez"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Badajoz"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "hnavarro@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Dimas Alberola Donoso S.Coop."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 136,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Lorenzo Bartolomé Cámara"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Baleares"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "tiburciomoliner@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Supermercados Niño S.A."
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Cirino Balaguer Villanueva"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "86366653C"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "nereida40@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Distribuciones del Norte S.Com."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "nereida40@example.org"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 138,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Albano Ros Mateos"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "85334008Y"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Salamanca"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "zmur@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 139,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Leandra Escrivá Santos"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "62076754F"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Albacete"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "luquerosario@example.net"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "luquerosario@example.net"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 140,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Violeta de Escobar"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "32281247B"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Tarragona"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "leonmena@example.net"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "32281247b"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 141,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "María Del Carmen Felipa Frías Costa"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Cuenca"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "uplaza@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Rozas y asociados S.L.N.E"
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Cantabria"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "isabel51@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Carmen Delgado Gilabert"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Grupo Nieto S.Com."
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Petrona Haro Daza"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "78347194V"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Valencia"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "ubriones@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 144,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Gervasio del Acuña"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Córdoba"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "lhuguet@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Manufacturas Díaz & Asociados S.A."
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Granada"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "almajover@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Benita Olivera Acosta"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Inversiones XB S.Com."
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Melilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "vilmacarballo@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Suministros Osuna S.A.T."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Juliana Mariscal Roma"
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ovidio Carrasco Palomino"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Jaén"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "ycanete@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Patiño & Asociados S.A."
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "León"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "inesmanjon@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Benavides y asociados S.Coop."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Almudena Palmer Rico"
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Encarnación Lara Garmendia"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "93117235X"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "La Rioja"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "tllano@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 150,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Jafet Herrero"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "85905896E"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Huelva"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "psalgado@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 151,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Lorena Almeida Pedro"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "36755817T"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Guipúzcoa"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "ferrandobasilio@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 152,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Telmo Casanovas Arana"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "León"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "jose89@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Servicios Neira & Asociados S.Coop."
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "César Cañas"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Madrid"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "fulgenciolopez@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Comercial Globales S.A."
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ciriaco del Camps"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Guipúzcoa"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "azaharlloret@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Manufacturas del Norte S.Com."
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "María Belén Sáenz"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "21006254D"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Segovia"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "sebastian71@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 156,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Cebrián Cárdenas Roma"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Huesca"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "pacificaalcala@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Hnos Aragonés S.L."
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Arturo Mateu-Lago"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "52265293R"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Málaga"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "emarin@example.net"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "emarin@example.net"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 158,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Irma Campo Artigas"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "95562301S"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Burgos"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "victoriano74@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 159,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ariel Vargas-Agustí"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "49611013J"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Lleida"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "vilanovaprimitivo@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 160,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Cloe Tolosa Pont"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "07765170W"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Soria"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "xpadilla@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 161,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Adelina Feliu Calleja"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "11107676X"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Badajoz"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "americomayol@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 162,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Amancio Pastor Carreño"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "58495482L"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "elisabet68@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Tere Manrique Villar S.C.P"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "elisabet68@example.net"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 163,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Sonia Bellido Pino"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Córdoba"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "eloysolana@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Nicolau y asociados S.A."
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Esteban Llanos España"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Barcelona"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "jordi76@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Hermanos Herranz S.Coop."
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Hector Quique Benito Aranda"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Almería"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "sabascaparros@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Esperanza Sotelo Pla S.L."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 166,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Fito Sala Rocamora"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Melilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "otorres@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Marcos y Cuervo S.Coop."
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Azeneth del Baró"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "67949296M"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Teruel"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "caparrosvidal@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 168,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Arsenio Oliveras Lerma"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "81099117J"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Zamora"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "sosaclaudia@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 169,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Álava"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "ismael05@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Felisa Recio Cabello"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Farmaceútica PSW S.A."
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ariadna Bárcena Martí"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Zaragoza"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "berrocalseveriano@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Desarrollo Medina y asociados S.L.N.E"
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Sonia Sarmiento Frutos"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "14883808W"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Pontevedra"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "carmela25@example.net"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "14883808w"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 172,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Milagros Calderon-Jordán"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Huelva"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "jlobo@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Comercial Zabala S.Coop."
+      }
+    ]
+  },
+  {
+    "id": 173,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Eusebia Huertas Pardo"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "76936318F"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Albacete"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "mbolanos@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 174,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Renata del Vall"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Córdoba"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "mariaalvarez@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Suarez y asociados S.L.N.E"
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Teodoro Salinas"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "32787638B"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Zaragoza"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "esther11@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 176,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Jaén"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "cruzsalud@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Azcona y asociados S.L."
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Juan José Palomares Pinilla"
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Isidro de Agullo"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Pontevedra"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "artigaslucas@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Narváez y Rocamora S.L.N.E"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 178,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Guipúzcoa"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "candelabarco@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Barberá y Luque S.A."
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "luque"
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Lidia Anaya Alcántara"
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Quique José María Figueras Aguirre"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Melilla"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "gutierrezciro@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Pozo & Asociados S.Com."
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Rafaela Milla Vall"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "18115318N"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "andres58@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Comercial Castellana S.L.L."
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Dimas Vidal Gascón"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "84904306J"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Ourense"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "bernattomas@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 182,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Liliana Bolaños Alfonso"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Palencia"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "susana64@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Hermanos Sosa S.L.L."
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "Huesca"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "armida98@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "PERSON",
+        "valor": "Rafael de Luna"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Promociones del Levante S.L."
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Ani Garmendia Riba"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Ávila"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "gisela70@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Alimentación EDWJ S.L."
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Dalila Perelló Pineda"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "47399891L"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Navarra"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "oquintanilla@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 186,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Heriberto Mendoza"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "98042757J"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Málaga"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "biglesia@example.com"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "LOCATION",
+        "valor": "98042757j"
+      }
+    ],
+    "fn": []
+  },
+  {
+    "id": 187,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Fulgencio Jódar Torres"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "96903414K"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "jgarzon@example.com"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Fábrica Aguirre S.L."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 188,
+    "dominio": "Financiero",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Macaria Solano Sanjuan"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Ourense"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "pinedojose@example.net"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Folch y Poza S.L.U."
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 189,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Dani Acedo Pujol"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Málaga"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "puentesabina@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Manuela Jaén Sotelo S.A."
+      }
+    ]
+  },
+  {
+    "id": 190,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Imelda Lerma Tello"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "33032854R"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Granada"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "emilioibanez@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 191,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Álvaro Morán Luís"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Teruel"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "felixcervantes@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Calvet y Lucas S.A."
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Agapito Gustavo Puerta Peiró"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "32746484G"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "febe52@example.org"
+      },
+      {
+        "tipo": "ORG",
+        "valor": "Palomo y Ponce S.A.D"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 193,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Jose Manuel del Merino"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Badajoz"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "lolacanellas@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Despacho Roldán S.L."
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "dominio": "RRHH",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Efraín Asensio Botella"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "56101819N"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "climacooliver@example.com"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Restauración Pinedo S.A."
+      }
+    ]
+  },
+  {
+    "id": 195,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Gisela Úrsula Blanch Abellán"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "76595027J"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Valencia"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "rafaela78@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 196,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Jose Angel Zaragoza Carreras"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Las Palmas"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "ramonachico@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Echevarría y asociados S.A."
+      }
+    ]
+  },
+  {
+    "id": 197,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Candelario Ruben Portero Company"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "09584773Y"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Almería"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "wpuig@example.net"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 198,
+    "dominio": "Médico",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Amor Cabrero Requena"
+      },
+      {
+        "tipo": "ID_CARD",
+        "valor": "79463502C"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "León"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "dcabanillas@example.org"
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "id": 199,
+    "dominio": "Legal",
+    "tp": [
+      {
+        "tipo": "PERSON",
+        "valor": "Rico Juan Manuel Amat Bartolomé"
+      },
+      {
+        "tipo": "LOCATION",
+        "valor": "Santa Cruz de Tenerife"
+      },
+      {
+        "tipo": "EMAIL",
+        "valor": "torrecillaamanda@example.net"
+      }
+    ],
+    "fp": [
+      {
+        "tipo": "PERSON",
+        "valor": "juan manuel amat bartolomé"
+      }
+    ],
+    "fn": [
+      {
+        "tipo": "ORG",
+        "valor": "Comercializadora FYG S.A."
+      }
+    ]
+  }
+]

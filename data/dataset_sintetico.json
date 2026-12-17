@@ -1,0 +1,2402 @@
+[
+    {
+        "id":0,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Juan José Lerma Somoza (DNI: 19523619T). El paciente reside en Teruel y su contacto es remigio82@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Juan José Lerma Somoza",
+            "ID_CARD":"19523619T",
+            "LOCATION":"Teruel",
+            "EMAIL":"remigio82@example.org",
+            "ORG":"Infraestructuras IJW S.L."
+        }
+    },
+    {
+        "id":1,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Araceli Salmerón Escribano (DNI: 69134153V). El paciente reside en Málaga y su contacto es agudojenny@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Araceli Salmerón Escribano",
+            "ID_CARD":"69134153V",
+            "LOCATION":"Málaga",
+            "EMAIL":"agudojenny@example.net",
+            "ORG":"Ferrando y asociados S.Coop."
+        }
+    },
+    {
+        "id":2,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Renato Martí-Artigas (DNI: 08690515B). El paciente reside en La Coruña y su contacto es basenjo@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Renato Martí-Artigas",
+            "ID_CARD":"08690515B",
+            "LOCATION":"La Coruña",
+            "EMAIL":"basenjo@example.org",
+            "ORG":"Arnaiz y Sotelo S.Com."
+        }
+    },
+    {
+        "id":3,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Salud Martinez Herranz ha intentado una transferencia desde Tarragona. Entidad emisora: Marisol Castillo Español S.L.N.E. Notificar a pazosnarciso@example.org.",
+        "ground_truth":{
+            "PERSON":"Salud Martinez Herranz",
+            "ID_CARD":"44868572B",
+            "LOCATION":"Tarragona",
+            "EMAIL":"pazosnarciso@example.org",
+            "ORG":"Marisol Castillo Español S.L.N.E"
+        }
+    },
+    {
+        "id":4,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Marcelo Coll-Revilla (DNI: 42857519D). El paciente reside en Granada y su contacto es qvergara@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Marcelo Coll-Revilla",
+            "ID_CARD":"42857519D",
+            "LOCATION":"Granada",
+            "EMAIL":"qvergara@example.org",
+            "ORG":"Soluciones TBC S.A."
+        }
+    },
+    {
+        "id":5,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Ricarda Mata Jódar. DNI registrado: 82587478K. Empresa anterior: Alimentación Ibérica S.L.. Enviar feedback a utorrecilla@example.com.",
+        "ground_truth":{
+            "PERSON":"Ricarda Mata Jódar",
+            "ID_CARD":"82587478K",
+            "LOCATION":"Asturias",
+            "EMAIL":"utorrecilla@example.com",
+            "ORG":"Alimentación Ibérica S.L."
+        }
+    },
+    {
+        "id":6,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Chuy Angulo Becerra (DNI: 54779250N). El paciente reside en Teruel y su contacto es jose-luisprado@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Chuy Angulo Becerra",
+            "ID_CARD":"54779250N",
+            "LOCATION":"Teruel",
+            "EMAIL":"jose-luisprado@example.com",
+            "ORG":"Hnos Amador S.L."
+        }
+    },
+    {
+        "id":7,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Anna Redondo Iniesta (DNI: 52434943A). El paciente reside en Guadalajara y su contacto es fgalvan@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Anna Redondo Iniesta",
+            "ID_CARD":"52434943A",
+            "LOCATION":"Guadalajara",
+            "EMAIL":"fgalvan@example.com",
+            "ORG":"Hotel YS S.L.N.E"
+        }
+    },
+    {
+        "id":8,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Hilario Cruz Feijoo Ramón (DNI: 45586244Z). El paciente reside en Almería y su contacto es moraprudencio@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Hilario Cruz Feijoo Ramón",
+            "ID_CARD":"45586244Z",
+            "LOCATION":"Almería",
+            "EMAIL":"moraprudencio@example.org",
+            "ORG":"Transportes Gras S.A."
+        }
+    },
+    {
+        "id":9,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Moreno Carpio Pozuelo. La empresa Paulina Quero Navas S.Com. solicita su presencia en Guipúzcoa por el caso 405\/2026. Contacto: gsegura@example.net.",
+        "ground_truth":{
+            "PERSON":"Moreno Carpio Pozuelo",
+            "ID_CARD":"91603630N",
+            "LOCATION":"Guipúzcoa",
+            "EMAIL":"gsegura@example.net",
+            "ORG":"Paulina Quero Navas S.Com."
+        }
+    },
+    {
+        "id":10,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Bernabé Abascal Guzmán (DNI: 25424795C). El paciente reside en Jaén y su contacto es amoraroca@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Bernabé Abascal Guzmán",
+            "ID_CARD":"25424795C",
+            "LOCATION":"Jaén",
+            "EMAIL":"amoraroca@example.org",
+            "ORG":"Conesa y asociados S.Coop."
+        }
+    },
+    {
+        "id":11,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Paula Sancho-Bermudez ha intentado una transferencia desde Huelva. Entidad emisora: Guitart y Cerdá S.L.. Notificar a hipolitoandres@example.org.",
+        "ground_truth":{
+            "PERSON":"Paula Sancho-Bermudez",
+            "ID_CARD":"87996410C",
+            "LOCATION":"Huelva",
+            "EMAIL":"hipolitoandres@example.org",
+            "ORG":"Guitart y Cerdá S.L."
+        }
+    },
+    {
+        "id":12,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Azucena Manjón Capdevila ha intentado una transferencia desde Santa Cruz de Tenerife. Entidad emisora: Construcción Marti y asociados S.Coop.. Notificar a miguelabosch@example.net.",
+        "ground_truth":{
+            "PERSON":"Azucena Manjón Capdevila",
+            "ID_CARD":"93250341S",
+            "LOCATION":"Santa Cruz de Tenerife",
+            "EMAIL":"miguelabosch@example.net",
+            "ORG":"Construcción Marti y asociados S.Coop."
+        }
+    },
+    {
+        "id":13,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Sabina Rodríguez (DNI: 17311505A). El paciente reside en Sevilla y su contacto es osoriosebastian@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Sabina Rodríguez",
+            "ID_CARD":"17311505A",
+            "LOCATION":"Sevilla",
+            "EMAIL":"osoriosebastian@example.org",
+            "ORG":"Ferrero & Asociados S.A."
+        }
+    },
+    {
+        "id":14,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Norberto Peral Tena. DNI registrado: 79257873B. Empresa anterior: Supermercados Sureda y asociados S.A.. Enviar feedback a gverdu@example.com.",
+        "ground_truth":{
+            "PERSON":"Norberto Peral Tena",
+            "ID_CARD":"79257873B",
+            "LOCATION":"Ciudad",
+            "EMAIL":"gverdu@example.com",
+            "ORG":"Supermercados Sureda y asociados S.A."
+        }
+    },
+    {
+        "id":15,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Alejandra Guitart Cañas (DNI: 49945993K). El paciente reside en León y su contacto es isidoro92@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Alejandra Guitart Cañas",
+            "ID_CARD":"49945993K",
+            "LOCATION":"León",
+            "EMAIL":"isidoro92@example.net",
+            "ORG":"Talleres Grande S.Coop."
+        }
+    },
+    {
+        "id":16,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Carlota Elías López. DNI registrado: 11305890X. Empresa anterior: Maxi Feliu Alvarado S.L.. Enviar feedback a arnausalome@example.org.",
+        "ground_truth":{
+            "PERSON":"Carlota Elías López",
+            "ID_CARD":"11305890X",
+            "LOCATION":"Cáceres",
+            "EMAIL":"arnausalome@example.org",
+            "ORG":"Maxi Feliu Alvarado S.L."
+        }
+    },
+    {
+        "id":17,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Pelayo Báez (DNI: 58531429V). El paciente reside en Alicante y su contacto es ufernandez@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Pelayo Báez",
+            "ID_CARD":"58531429V",
+            "LOCATION":"Alicante",
+            "EMAIL":"ufernandez@example.org",
+            "ORG":"Fábrica Aller y asociados S.L."
+        }
+    },
+    {
+        "id":18,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Octavia Zamora Barrio. DNI registrado: 47079682Q. Empresa anterior: Perla Guitart Mancebo S.A.. Enviar feedback a hildaestevez@example.org.",
+        "ground_truth":{
+            "PERSON":"Octavia Zamora Barrio",
+            "ID_CARD":"47079682Q",
+            "LOCATION":"Barcelona",
+            "EMAIL":"hildaestevez@example.org",
+            "ORG":"Perla Guitart Mancebo S.A."
+        }
+    },
+    {
+        "id":19,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Ceferino Pellicer Escudero. La empresa Fábrica Rocamora S.Com. solicita su presencia en Alicante por el caso 405\/2026. Contacto: modesto19@example.org.",
+        "ground_truth":{
+            "PERSON":"Ceferino Pellicer Escudero",
+            "ID_CARD":"19585670C",
+            "LOCATION":"Alicante",
+            "EMAIL":"modesto19@example.org",
+            "ORG":"Fábrica Rocamora S.Com."
+        }
+    },
+    {
+        "id":20,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Borja Mateos Falcón. La empresa Mulet y asociados S.A. solicita su presencia en Vizcaya por el caso 405\/2026. Contacto: candido48@example.org.",
+        "ground_truth":{
+            "PERSON":"Borja Mateos Falcón",
+            "ID_CARD":"86901723H",
+            "LOCATION":"Vizcaya",
+            "EMAIL":"candido48@example.org",
+            "ORG":"Mulet y asociados S.A."
+        }
+    },
+    {
+        "id":21,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Federico Anguita Moles ha intentado una transferencia desde Albacete. Entidad emisora: Anglada y González S.L.N.E. Notificar a tamara39@example.org.",
+        "ground_truth":{
+            "PERSON":"Federico Anguita Moles",
+            "ID_CARD":"84581474D",
+            "LOCATION":"Albacete",
+            "EMAIL":"tamara39@example.org",
+            "ORG":"Anglada y González S.L.N.E"
+        }
+    },
+    {
+        "id":22,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Manuela Barranco. DNI registrado: 23157302M. Empresa anterior: Alvarado y Calderón S.Com.. Enviar feedback a wluna@example.net.",
+        "ground_truth":{
+            "PERSON":"Manuela Barranco",
+            "ID_CARD":"23157302M",
+            "LOCATION":"Cuenca",
+            "EMAIL":"wluna@example.net",
+            "ORG":"Alvarado y Calderón S.Com."
+        }
+    },
+    {
+        "id":23,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Eugenio Cano Balaguer (DNI: 69715862X). El paciente reside en Asturias y su contacto es anselma75@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Eugenio Cano Balaguer",
+            "ID_CARD":"69715862X",
+            "LOCATION":"Asturias",
+            "EMAIL":"anselma75@example.com",
+            "ORG":"Hervia y Losa S.L."
+        }
+    },
+    {
+        "id":24,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Isaura Pedraza (DNI: 31436588G). El paciente reside en Córdoba y su contacto es mazaalma@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Isaura Pedraza",
+            "ID_CARD":"31436588G",
+            "LOCATION":"Córdoba",
+            "EMAIL":"mazaalma@example.org",
+            "ORG":"Fuertes y Torrecilla S.Coop."
+        }
+    },
+    {
+        "id":25,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario León Calatayud Alemany ha intentado una transferencia desde Burgos. Entidad emisora: Mora y Gámez S.A.. Notificar a vmerino@example.net.",
+        "ground_truth":{
+            "PERSON":"León Calatayud Alemany",
+            "ID_CARD":"39964213B",
+            "LOCATION":"Burgos",
+            "EMAIL":"vmerino@example.net",
+            "ORG":"Mora y Gámez S.A."
+        }
+    },
+    {
+        "id":26,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Leocadia Galán Santos ha intentado una transferencia desde Tarragona. Entidad emisora: Eduardo Díez Prado S.L.L.. Notificar a macariopavon@example.org.",
+        "ground_truth":{
+            "PERSON":"Leocadia Galán Santos",
+            "ID_CARD":"34093831B",
+            "LOCATION":"Tarragona",
+            "EMAIL":"macariopavon@example.org",
+            "ORG":"Eduardo Díez Prado S.L.L."
+        }
+    },
+    {
+        "id":27,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Carina Duque (DNI: 05363253K). El paciente reside en Ceuta y su contacto es pvicens@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Carina Duque",
+            "ID_CARD":"05363253K",
+            "LOCATION":"Ceuta",
+            "EMAIL":"pvicens@example.net",
+            "ORG":"Luna Palacios Borja S.Com."
+        }
+    },
+    {
+        "id":28,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Valero Alfredo Falcó Pinilla. La empresa Hermanos Peinado S.Com. solicita su presencia en Melilla por el caso 405\/2026. Contacto: marcelino51@example.org.",
+        "ground_truth":{
+            "PERSON":"Valero Alfredo Falcó Pinilla",
+            "ID_CARD":"34644547S",
+            "LOCATION":"Melilla",
+            "EMAIL":"marcelino51@example.org",
+            "ORG":"Hermanos Peinado S.Com."
+        }
+    },
+    {
+        "id":29,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Amarilis Alcaraz Ribes ha intentado una transferencia desde Cantabria. Entidad emisora: Industrias Española S.Coop.. Notificar a roselloxiomara@example.net.",
+        "ground_truth":{
+            "PERSON":"Amarilis Alcaraz Ribes",
+            "ID_CARD":"76405013W",
+            "LOCATION":"Cantabria",
+            "EMAIL":"roselloxiomara@example.net",
+            "ORG":"Industrias Española S.Coop."
+        }
+    },
+    {
+        "id":30,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Feliciana Porta Albero (DNI: 17534919H). El paciente reside en Girona y su contacto es anunciacion86@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Feliciana Porta Albero",
+            "ID_CARD":"17534919H",
+            "LOCATION":"Girona",
+            "EMAIL":"anunciacion86@example.net",
+            "ORG":"Yolanda Aragón Pinedo S.L.L."
+        }
+    },
+    {
+        "id":31,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: María Dolores Ramón Alegre. DNI registrado: 39261281M. Empresa anterior: Talleres WDDU S.Com.. Enviar feedback a casarestito@example.org.",
+        "ground_truth":{
+            "PERSON":"María Dolores Ramón Alegre",
+            "ID_CARD":"39261281M",
+            "LOCATION":"Álava",
+            "EMAIL":"casarestito@example.org",
+            "ORG":"Talleres WDDU S.Com."
+        }
+    },
+    {
+        "id":32,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Rita Izaguirre Pino (DNI: 07649315K). El paciente reside en Asturias y su contacto es hrecio@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Rita Izaguirre Pino",
+            "ID_CARD":"07649315K",
+            "LOCATION":"Asturias",
+            "EMAIL":"hrecio@example.net",
+            "ORG":"Talleres ZG S.L.L."
+        }
+    },
+    {
+        "id":33,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Desiderio Sandoval Calvo. DNI registrado: 99650107P. Empresa anterior: Desarrollo Mateo & Asociados S.C.P. Enviar feedback a jesusgarmendia@example.net.",
+        "ground_truth":{
+            "PERSON":"Desiderio Sandoval Calvo",
+            "ID_CARD":"99650107P",
+            "LOCATION":"La Coruña",
+            "EMAIL":"jesusgarmendia@example.net",
+            "ORG":"Desarrollo Mateo & Asociados S.C.P"
+        }
+    },
+    {
+        "id":34,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Anastasio Montes Cifuentes (DNI: 94109830V). El paciente reside en Huelva y su contacto es toledoandres@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Anastasio Montes Cifuentes",
+            "ID_CARD":"94109830V",
+            "LOCATION":"Huelva",
+            "EMAIL":"toledoandres@example.net",
+            "ORG":"Inmobiliaria Española S.Com."
+        }
+    },
+    {
+        "id":35,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Ester Giralt. La empresa Infraestructuras Ibérica S.C.P solicita su presencia en Tarragona por el caso 405\/2026. Contacto: vacosta@example.com.",
+        "ground_truth":{
+            "PERSON":"Ester Giralt",
+            "ID_CARD":"65697939A",
+            "LOCATION":"Tarragona",
+            "EMAIL":"vacosta@example.com",
+            "ORG":"Infraestructuras Ibérica S.C.P"
+        }
+    },
+    {
+        "id":36,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Ester Aragón Colom (DNI: 23396180M). El paciente reside en Jaén y su contacto es blanca66@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Ester Aragón Colom",
+            "ID_CARD":"23396180M",
+            "LOCATION":"Jaén",
+            "EMAIL":"blanca66@example.com",
+            "ORG":"Despacho ZMNB S.L.N.E"
+        }
+    },
+    {
+        "id":37,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Pascuala Roura-Manzanares (DNI: 69587936X). El paciente reside en Almería y su contacto es amor59@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Pascuala Roura-Manzanares",
+            "ID_CARD":"69587936X",
+            "LOCATION":"Almería",
+            "EMAIL":"amor59@example.net",
+            "ORG":"Suministros WX S.A."
+        }
+    },
+    {
+        "id":38,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Visitación Lucía Tomas Manjón ha intentado una transferencia desde Córdoba. Entidad emisora: Varela y asociados S.Coop.. Notificar a german33@example.net.",
+        "ground_truth":{
+            "PERSON":"Visitación Lucía Tomas Manjón",
+            "ID_CARD":"67224576S",
+            "LOCATION":"Córdoba",
+            "EMAIL":"german33@example.net",
+            "ORG":"Varela y asociados S.Coop."
+        }
+    },
+    {
+        "id":39,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Juan Manuel Enríquez (DNI: 02821399N). El paciente reside en Cáceres y su contacto es sedanoignacia@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Juan Manuel Enríquez",
+            "ID_CARD":"02821399N",
+            "LOCATION":"Cáceres",
+            "EMAIL":"sedanoignacia@example.com",
+            "ORG":"Consultoría Ibéricos S.Coop."
+        }
+    },
+    {
+        "id":40,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Ernesto Jose Ignacio Gelabert Carreño (DNI: 73297531G). El paciente reside en Madrid y su contacto es modestaarias@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Ernesto Jose Ignacio Gelabert Carreño",
+            "ID_CARD":"73297531G",
+            "LOCATION":"Madrid",
+            "EMAIL":"modestaarias@example.org",
+            "ORG":"Supermercados EI S.C.P"
+        }
+    },
+    {
+        "id":41,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Verónica Matilde Ibáñez Gallart. DNI registrado: 23559756M. Empresa anterior: Carreño y Quiroga S.Coop.. Enviar feedback a lgimenez@example.org.",
+        "ground_truth":{
+            "PERSON":"Verónica Matilde Ibáñez Gallart",
+            "ID_CARD":"23559756M",
+            "LOCATION":"Córdoba",
+            "EMAIL":"lgimenez@example.org",
+            "ORG":"Carreño y Quiroga S.Coop."
+        }
+    },
+    {
+        "id":42,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para José María Hierro. La empresa Gras y Cases S.Com. solicita su presencia en Las Palmas por el caso 405\/2026. Contacto: pascualsusana@example.com.",
+        "ground_truth":{
+            "PERSON":"José María Hierro",
+            "ID_CARD":"02595793J",
+            "LOCATION":"Las Palmas",
+            "EMAIL":"pascualsusana@example.com",
+            "ORG":"Gras y Cases S.Com."
+        }
+    },
+    {
+        "id":43,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Fermín Tenorio Clavero. DNI registrado: 90775030X. Empresa anterior: Hnos Mir S.L.N.E. Enviar feedback a leiregomis@example.net.",
+        "ground_truth":{
+            "PERSON":"Fermín Tenorio Clavero",
+            "ID_CARD":"90775030X",
+            "LOCATION":"Huesca",
+            "EMAIL":"leiregomis@example.net",
+            "ORG":"Hnos Mir S.L.N.E"
+        }
+    },
+    {
+        "id":44,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Nicanor Blanes ha intentado una transferencia desde Almería. Entidad emisora: María Fernanda Amaya Soria S.L.L.. Notificar a adan73@example.com.",
+        "ground_truth":{
+            "PERSON":"Nicanor Blanes",
+            "ID_CARD":"30586540J",
+            "LOCATION":"Almería",
+            "EMAIL":"adan73@example.com",
+            "ORG":"María Fernanda Amaya Soria S.L.L."
+        }
+    },
+    {
+        "id":45,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: José Mari Daniel Roda Bermúdez. DNI registrado: 02789510R. Empresa anterior: Melero y asociados S.A.. Enviar feedback a jose-luis54@example.com.",
+        "ground_truth":{
+            "PERSON":"José Mari Daniel Roda Bermúdez",
+            "ID_CARD":"02789510R",
+            "LOCATION":"Álava",
+            "EMAIL":"jose-luis54@example.com",
+            "ORG":"Melero y asociados S.A."
+        }
+    },
+    {
+        "id":46,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Elpidio Albero Viña. DNI registrado: 60504812T. Empresa anterior: Manufacturas del Noroeste S.L.N.E. Enviar feedback a hblanca@example.com.",
+        "ground_truth":{
+            "PERSON":"Elpidio Albero Viña",
+            "ID_CARD":"60504812T",
+            "LOCATION":"Segovia",
+            "EMAIL":"hblanca@example.com",
+            "ORG":"Manufacturas del Noroeste S.L.N.E"
+        }
+    },
+    {
+        "id":47,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Lola Barrios Pozuelo (DNI: 32905198H). El paciente reside en Navarra y su contacto es aquintana@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Lola Barrios Pozuelo",
+            "ID_CARD":"32905198H",
+            "LOCATION":"Navarra",
+            "EMAIL":"aquintana@example.com",
+            "ORG":"Familia Casares S.Coop."
+        }
+    },
+    {
+        "id":48,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Lina Ferrer (DNI: 36617045X). El paciente reside en Jaén y su contacto es lourdesarino@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Lina Ferrer",
+            "ID_CARD":"36617045X",
+            "LOCATION":"Jaén",
+            "EMAIL":"lourdesarino@example.net",
+            "ORG":"Hnos Costa S.L."
+        }
+    },
+    {
+        "id":49,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Ignacia Valera Ledesma. DNI registrado: 78122363B. Empresa anterior: Manjón & Asociados S.L.N.E. Enviar feedback a fusterivan@example.net.",
+        "ground_truth":{
+            "PERSON":"Ignacia Valera Ledesma",
+            "ID_CARD":"78122363B",
+            "LOCATION":"Barcelona",
+            "EMAIL":"fusterivan@example.net",
+            "ORG":"Manjón & Asociados S.L.N.E"
+        }
+    },
+    {
+        "id":50,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Ligia Pelayo Lucena (DNI: 91509853Y). El paciente reside en Almería y su contacto es loretonogues@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Ligia Pelayo Lucena",
+            "ID_CARD":"91509853Y",
+            "LOCATION":"Almería",
+            "EMAIL":"loretonogues@example.net",
+            "ORG":"Alimentación IHV S.Coop."
+        }
+    },
+    {
+        "id":51,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Dani Mayo Real ha intentado una transferencia desde Zaragoza. Entidad emisora: Transportes Integrales S.C.P. Notificar a vivianavillalonga@example.org.",
+        "ground_truth":{
+            "PERSON":"Dani Mayo Real",
+            "ID_CARD":"77108778J",
+            "LOCATION":"Zaragoza",
+            "EMAIL":"vivianavillalonga@example.org",
+            "ORG":"Transportes Integrales S.C.P"
+        }
+    },
+    {
+        "id":52,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Heraclio Oliver ha intentado una transferencia desde Segovia. Entidad emisora: Múgica y Navarrete S.Com.. Notificar a apolinar92@example.org.",
+        "ground_truth":{
+            "PERSON":"Heraclio Oliver",
+            "ID_CARD":"83016402H",
+            "LOCATION":"Segovia",
+            "EMAIL":"apolinar92@example.org",
+            "ORG":"Múgica y Navarrete S.Com."
+        }
+    },
+    {
+        "id":53,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Enrique Ferrández Alemany. La empresa Llamas & Asociados S.Com. solicita su presencia en Cantabria por el caso 405\/2026. Contacto: sevezaragoza@example.org.",
+        "ground_truth":{
+            "PERSON":"Enrique Ferrández Alemany",
+            "ID_CARD":"95755539F",
+            "LOCATION":"Cantabria",
+            "EMAIL":"sevezaragoza@example.org",
+            "ORG":"Llamas & Asociados S.Com."
+        }
+    },
+    {
+        "id":54,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Samu Casemiro Bello Carranza ha intentado una transferencia desde Baleares. Entidad emisora: Transportes Gisbert S.Coop.. Notificar a bmontero@example.org.",
+        "ground_truth":{
+            "PERSON":"Samu Casemiro Bello Carranza",
+            "ID_CARD":"19519053B",
+            "LOCATION":"Baleares",
+            "EMAIL":"bmontero@example.org",
+            "ORG":"Transportes Gisbert S.Coop."
+        }
+    },
+    {
+        "id":55,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Gaspar Bas Cano. La empresa Mireia Benítez Valdés S.Com. solicita su presencia en Madrid por el caso 405\/2026. Contacto: gracielaromero@example.org.",
+        "ground_truth":{
+            "PERSON":"Gaspar Bas Cano",
+            "ID_CARD":"90777807G",
+            "LOCATION":"Madrid",
+            "EMAIL":"gracielaromero@example.org",
+            "ORG":"Mireia Benítez Valdés S.Com."
+        }
+    },
+    {
+        "id":56,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Lupita Roselló Mendoza (DNI: 63701378A). El paciente reside en Murcia y su contacto es qcarbo@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Lupita Roselló Mendoza",
+            "ID_CARD":"63701378A",
+            "LOCATION":"Murcia",
+            "EMAIL":"qcarbo@example.net",
+            "ORG":"Industrias AZ S.A."
+        }
+    },
+    {
+        "id":57,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Felicidad Leonor Quintana Viñas ha intentado una transferencia desde Salamanca. Entidad emisora: Soto & Asociados S.L.. Notificar a lourdes33@example.com.",
+        "ground_truth":{
+            "PERSON":"Felicidad Leonor Quintana Viñas",
+            "ID_CARD":"12573666A",
+            "LOCATION":"Salamanca",
+            "EMAIL":"lourdes33@example.com",
+            "ORG":"Soto & Asociados S.L."
+        }
+    },
+    {
+        "id":58,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Paloma Caro ha intentado una transferencia desde Alicante. Entidad emisora: Industrias EK S.A.. Notificar a jagustin@example.org.",
+        "ground_truth":{
+            "PERSON":"Paloma Caro",
+            "ID_CARD":"05967350T",
+            "LOCATION":"Alicante",
+            "EMAIL":"jagustin@example.org",
+            "ORG":"Industrias EK S.A."
+        }
+    },
+    {
+        "id":59,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Calista Vicente Poza. DNI registrado: 35128860V. Empresa anterior: Alimentación QB S.Com.. Enviar feedback a bertosoriano@example.org.",
+        "ground_truth":{
+            "PERSON":"Calista Vicente Poza",
+            "ID_CARD":"35128860V",
+            "LOCATION":"Burgos",
+            "EMAIL":"bertosoriano@example.org",
+            "ORG":"Alimentación QB S.Com."
+        }
+    },
+    {
+        "id":60,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Rosalía Andres Guillen ha intentado una transferencia desde Málaga. Entidad emisora: Promociones PVLM S.L.. Notificar a barriostatiana@example.com.",
+        "ground_truth":{
+            "PERSON":"Rosalía Andres Guillen",
+            "ID_CARD":"64722245S",
+            "LOCATION":"Málaga",
+            "EMAIL":"barriostatiana@example.com",
+            "ORG":"Promociones PVLM S.L."
+        }
+    },
+    {
+        "id":61,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Gaspar Ponce Hervás. La empresa Fábrica Soriano S.L.N.E solicita su presencia en La Rioja por el caso 405\/2026. Contacto: mamores@example.net.",
+        "ground_truth":{
+            "PERSON":"Gaspar Ponce Hervás",
+            "ID_CARD":"23106277V",
+            "LOCATION":"La Rioja",
+            "EMAIL":"mamores@example.net",
+            "ORG":"Fábrica Soriano S.L.N.E"
+        }
+    },
+    {
+        "id":62,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Miguel Ángel Sandoval-Saavedra ha intentado una transferencia desde Almería. Entidad emisora: Fábrica IEK S.A.. Notificar a felixoliveras@example.net.",
+        "ground_truth":{
+            "PERSON":"Miguel Ángel Sandoval-Saavedra",
+            "ID_CARD":"90803767C",
+            "LOCATION":"Almería",
+            "EMAIL":"felixoliveras@example.net",
+            "ORG":"Fábrica IEK S.A."
+        }
+    },
+    {
+        "id":63,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Armando Leocadio Bueno Pagès. La empresa Baltasar Quirós Cabrero S.Com. solicita su presencia en Madrid por el caso 405\/2026. Contacto: lozanoangelina@example.org.",
+        "ground_truth":{
+            "PERSON":"Armando Leocadio Bueno Pagès",
+            "ID_CARD":"05867198J",
+            "LOCATION":"Madrid",
+            "EMAIL":"lozanoangelina@example.org",
+            "ORG":"Baltasar Quirós Cabrero S.Com."
+        }
+    },
+    {
+        "id":64,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Pánfilo Prat Portero. DNI registrado: 05447034J. Empresa anterior: Suministros QY S.C.P. Enviar feedback a qfolch@example.com.",
+        "ground_truth":{
+            "PERSON":"Pánfilo Prat Portero",
+            "ID_CARD":"05447034J",
+            "LOCATION":"La Rioja",
+            "EMAIL":"qfolch@example.com",
+            "ORG":"Suministros QY S.C.P"
+        }
+    },
+    {
+        "id":65,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Jose Manuel de Cabeza. La empresa Armida Carvajal Santamaria S.A.U solicita su presencia en Cantabria por el caso 405\/2026. Contacto: canorufino@example.com.",
+        "ground_truth":{
+            "PERSON":"Jose Manuel de Cabeza",
+            "ID_CARD":"57810915R",
+            "LOCATION":"Cantabria",
+            "EMAIL":"canorufino@example.com",
+            "ORG":"Armida Carvajal Santamaria S.A.U"
+        }
+    },
+    {
+        "id":66,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Gastón Roselló Cazorla ha intentado una transferencia desde Alicante. Entidad emisora: Construcción del Noroeste S.L.N.E. Notificar a prudencioosuna@example.org.",
+        "ground_truth":{
+            "PERSON":"Gastón Roselló Cazorla",
+            "ID_CARD":"81186773Q",
+            "LOCATION":"Alicante",
+            "EMAIL":"prudencioosuna@example.org",
+            "ORG":"Construcción del Noroeste S.L.N.E"
+        }
+    },
+    {
+        "id":67,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Lucho Alarcón-Perales (DNI: 71927342V). El paciente reside en Sevilla y su contacto es renefrancisco@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Lucho Alarcón-Perales",
+            "ID_CARD":"71927342V",
+            "LOCATION":"Sevilla",
+            "EMAIL":"renefrancisco@example.com",
+            "ORG":"Hnos Valbuena S.L.L."
+        }
+    },
+    {
+        "id":68,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Marcos Cabeza. DNI registrado: 12992950C. Empresa anterior: Instalaciones del Sur S.A.. Enviar feedback a linaparejo@example.org.",
+        "ground_truth":{
+            "PERSON":"Marcos Cabeza",
+            "ID_CARD":"12992950C",
+            "LOCATION":"Salamanca",
+            "EMAIL":"linaparejo@example.org",
+            "ORG":"Instalaciones del Sur S.A."
+        }
+    },
+    {
+        "id":69,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Bruno Arrieta Aparicio. DNI registrado: 86460852B. Empresa anterior: Morera y Cerdán S.Coop.. Enviar feedback a herviapaulina@example.com.",
+        "ground_truth":{
+            "PERSON":"Bruno Arrieta Aparicio",
+            "ID_CARD":"86460852B",
+            "LOCATION":"Zamora",
+            "EMAIL":"herviapaulina@example.com",
+            "ORG":"Morera y Cerdán S.Coop."
+        }
+    },
+    {
+        "id":70,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Sebastian Ovidio Seco Ramis. La empresa Suministros LWV S.Coop. solicita su presencia en Segovia por el caso 405\/2026. Contacto: colomerdani@example.net.",
+        "ground_truth":{
+            "PERSON":"Sebastian Ovidio Seco Ramis",
+            "ID_CARD":"58776320G",
+            "LOCATION":"Segovia",
+            "EMAIL":"colomerdani@example.net",
+            "ORG":"Suministros LWV S.Coop."
+        }
+    },
+    {
+        "id":71,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Ani Martorell-Castillo (DNI: 34487492G). El paciente reside en Lleida y su contacto es wriera@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Ani Martorell-Castillo",
+            "ID_CARD":"34487492G",
+            "LOCATION":"Lleida",
+            "EMAIL":"wriera@example.net",
+            "ORG":"Soluciones Artigas S.A."
+        }
+    },
+    {
+        "id":72,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Noelia Eloísa Hervia Cabezas. DNI registrado: 07441440C. Empresa anterior: Restauración GCRR S.L.N.E. Enviar feedback a fberrocal@example.com.",
+        "ground_truth":{
+            "PERSON":"Noelia Eloísa Hervia Cabezas",
+            "ID_CARD":"07441440C",
+            "LOCATION":"Baleares",
+            "EMAIL":"fberrocal@example.com",
+            "ORG":"Restauración GCRR S.L.N.E"
+        }
+    },
+    {
+        "id":73,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Cruz Seguí-Solana. DNI registrado: 11864852A. Empresa anterior: Familia Roselló S.A.U. Enviar feedback a isaac49@example.com.",
+        "ground_truth":{
+            "PERSON":"Cruz Seguí-Solana",
+            "ID_CARD":"11864852A",
+            "LOCATION":"Tarragona",
+            "EMAIL":"isaac49@example.com",
+            "ORG":"Familia Roselló S.A.U"
+        }
+    },
+    {
+        "id":74,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Germán Estevez. La empresa Comercializadora Collado S.Com. solicita su presencia en Valencia por el caso 405\/2026. Contacto: merchetamayo@example.com.",
+        "ground_truth":{
+            "PERSON":"Germán Estevez",
+            "ID_CARD":"18139526R",
+            "LOCATION":"Valencia",
+            "EMAIL":"merchetamayo@example.com",
+            "ORG":"Comercializadora Collado S.Com."
+        }
+    },
+    {
+        "id":75,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Julia de Ferrándiz ha intentado una transferencia desde Soria. Entidad emisora: Chacón y Tormo S.A.. Notificar a gracianotorrijos@example.com.",
+        "ground_truth":{
+            "PERSON":"Julia de Ferrándiz",
+            "ID_CARD":"11255561M",
+            "LOCATION":"Soria",
+            "EMAIL":"gracianotorrijos@example.com",
+            "ORG":"Chacón y Tormo S.A."
+        }
+    },
+    {
+        "id":76,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Sabina Benet-Montero. La empresa Promociones RG S.Com. solicita su presencia en Barcelona por el caso 405\/2026. Contacto: maestrealfredo@example.net.",
+        "ground_truth":{
+            "PERSON":"Sabina Benet-Montero",
+            "ID_CARD":"64573112Z",
+            "LOCATION":"Barcelona",
+            "EMAIL":"maestrealfredo@example.net",
+            "ORG":"Promociones RG S.Com."
+        }
+    },
+    {
+        "id":77,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Trinidad Lorenzo Duarte (DNI: 23781694Q). El paciente reside en Toledo y su contacto es felipemir@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Trinidad Lorenzo Duarte",
+            "ID_CARD":"23781694Q",
+            "LOCATION":"Toledo",
+            "EMAIL":"felipemir@example.net",
+            "ORG":"Morante & Asociados S.A.U"
+        }
+    },
+    {
+        "id":78,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Salud Martinez Barros. DNI registrado: 16496177W. Empresa anterior: Lluch & Asociados S.L.. Enviar feedback a vacosta@example.net.",
+        "ground_truth":{
+            "PERSON":"Salud Martinez Barros",
+            "ID_CARD":"16496177W",
+            "LOCATION":"Baleares",
+            "EMAIL":"vacosta@example.net",
+            "ORG":"Lluch & Asociados S.L."
+        }
+    },
+    {
+        "id":79,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Mateo Luciano Clemente Ávila ha intentado una transferencia desde Baleares. Entidad emisora: Ángel Real Benet S.L.. Notificar a taboadaguillermo@example.net.",
+        "ground_truth":{
+            "PERSON":"Mateo Luciano Clemente Ávila",
+            "ID_CARD":"21959321W",
+            "LOCATION":"Baleares",
+            "EMAIL":"taboadaguillermo@example.net",
+            "ORG":"Ángel Real Benet S.L."
+        }
+    },
+    {
+        "id":80,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Sonia Iñiguez Bolaños. DNI registrado: 89637877T. Empresa anterior: Hnos Doménech S.L.. Enviar feedback a eliasantunez@example.org.",
+        "ground_truth":{
+            "PERSON":"Sonia Iñiguez Bolaños",
+            "ID_CARD":"89637877T",
+            "LOCATION":"Málaga",
+            "EMAIL":"eliasantunez@example.org",
+            "ORG":"Hnos Doménech S.L."
+        }
+    },
+    {
+        "id":81,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Eligia Bernarda Escrivá Aroca ha intentado una transferencia desde Segovia. Entidad emisora: Asdrubal Belmonte Adán S.A.. Notificar a fvalverde@example.net.",
+        "ground_truth":{
+            "PERSON":"Eligia Bernarda Escrivá Aroca",
+            "ID_CARD":"10780803J",
+            "LOCATION":"Segovia",
+            "EMAIL":"fvalverde@example.net",
+            "ORG":"Asdrubal Belmonte Adán S.A."
+        }
+    },
+    {
+        "id":82,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Chus Perea-Ledesma ha intentado una transferencia desde Castellón. Entidad emisora: Zaida Porcel Benavente S.Com.. Notificar a gbustos@example.net.",
+        "ground_truth":{
+            "PERSON":"Chus Perea-Ledesma",
+            "ID_CARD":"73327482D",
+            "LOCATION":"Castellón",
+            "EMAIL":"gbustos@example.net",
+            "ORG":"Zaida Porcel Benavente S.Com."
+        }
+    },
+    {
+        "id":83,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Óscar Ramos Patiño (DNI: 99793436R). El paciente reside en Las Palmas y su contacto es pcastells@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Óscar Ramos Patiño",
+            "ID_CARD":"99793436R",
+            "LOCATION":"Las Palmas",
+            "EMAIL":"pcastells@example.org",
+            "ORG":"Compañía Portillo S.Com."
+        }
+    },
+    {
+        "id":84,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Felipa Rozas Artigas ha intentado una transferencia desde Almería. Entidad emisora: Pombo y Alberola S.Coop.. Notificar a maria-doloreshierro@example.net.",
+        "ground_truth":{
+            "PERSON":"Felipa Rozas Artigas",
+            "ID_CARD":"24027644G",
+            "LOCATION":"Almería",
+            "EMAIL":"maria-doloreshierro@example.net",
+            "ORG":"Pombo y Alberola S.Coop."
+        }
+    },
+    {
+        "id":85,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Virginia Benítez (DNI: 52046961P). El paciente reside en Melilla y su contacto es conradojimenez@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Virginia Benítez",
+            "ID_CARD":"52046961P",
+            "LOCATION":"Melilla",
+            "EMAIL":"conradojimenez@example.org",
+            "ORG":"Alimentación Inteligentes S.L.L."
+        }
+    },
+    {
+        "id":86,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Arsenio del Caro. La empresa Amor & Asociados S.L. solicita su presencia en Las Palmas por el caso 405\/2026. Contacto: leonardo00@example.net.",
+        "ground_truth":{
+            "PERSON":"Arsenio del Caro",
+            "ID_CARD":"75681266L",
+            "LOCATION":"Las Palmas",
+            "EMAIL":"leonardo00@example.net",
+            "ORG":"Amor & Asociados S.L."
+        }
+    },
+    {
+        "id":87,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Estrella Gracia Abellán (DNI: 05880197V). El paciente reside en Santa Cruz de Tenerife y su contacto es cruzcorbacho@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Estrella Gracia Abellán",
+            "ID_CARD":"05880197V",
+            "LOCATION":"Santa Cruz de Tenerife",
+            "EMAIL":"cruzcorbacho@example.org",
+            "ORG":"Talleres Narváez y asociados S.A."
+        }
+    },
+    {
+        "id":88,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Celestino Yáñez Naranjo. La empresa Tecnologías Morán S.A. solicita su presencia en Tarragona por el caso 405\/2026. Contacto: gracianamacias@example.com.",
+        "ground_truth":{
+            "PERSON":"Celestino Yáñez Naranjo",
+            "ID_CARD":"28062608D",
+            "LOCATION":"Tarragona",
+            "EMAIL":"gracianamacias@example.com",
+            "ORG":"Tecnologías Morán S.A."
+        }
+    },
+    {
+        "id":89,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Ángel Bello Izquierdo (DNI: 69383540S). El paciente reside en Toledo y su contacto es solivares@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Ángel Bello Izquierdo",
+            "ID_CARD":"69383540S",
+            "LOCATION":"Toledo",
+            "EMAIL":"solivares@example.net",
+            "ORG":"Comercializadora Agustín y asociados S.L.L."
+        }
+    },
+    {
+        "id":90,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Aureliano Perelló Alcántara ha intentado una transferencia desde Burgos. Entidad emisora: Grupo Borrego S.A.. Notificar a talegre@example.org.",
+        "ground_truth":{
+            "PERSON":"Aureliano Perelló Alcántara",
+            "ID_CARD":"18323162M",
+            "LOCATION":"Burgos",
+            "EMAIL":"talegre@example.org",
+            "ORG":"Grupo Borrego S.A."
+        }
+    },
+    {
+        "id":91,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Pascual Ochoa Ibáñez ha intentado una transferencia desde Teruel. Entidad emisora: Hnos Reguera S.Com.. Notificar a martinfatima@example.org.",
+        "ground_truth":{
+            "PERSON":"Pascual Ochoa Ibáñez",
+            "ID_CARD":"04476861A",
+            "LOCATION":"Teruel",
+            "EMAIL":"martinfatima@example.org",
+            "ORG":"Hnos Reguera S.Com."
+        }
+    },
+    {
+        "id":92,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Isidora Gilabert. La empresa Epifanio Cifuentes Luque S.A.D solicita su presencia en Zaragoza por el caso 405\/2026. Contacto: odalys50@example.org.",
+        "ground_truth":{
+            "PERSON":"Isidora Gilabert",
+            "ID_CARD":"18776344H",
+            "LOCATION":"Zaragoza",
+            "EMAIL":"odalys50@example.org",
+            "ORG":"Epifanio Cifuentes Luque S.A.D"
+        }
+    },
+    {
+        "id":93,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Inmaculada Pelayo-Escamilla ha intentado una transferencia desde Cáceres. Entidad emisora: Consultoría Alvarado S.A.. Notificar a godofredoherrera@example.net.",
+        "ground_truth":{
+            "PERSON":"Inmaculada Pelayo-Escamilla",
+            "ID_CARD":"44707342B",
+            "LOCATION":"Cáceres",
+            "EMAIL":"godofredoherrera@example.net",
+            "ORG":"Consultoría Alvarado S.A."
+        }
+    },
+    {
+        "id":94,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Hortensia Rodriguez Escribano ha intentado una transferencia desde Santa Cruz de Tenerife. Entidad emisora: Barros y asociados S.C.P. Notificar a francisco-javierfiol@example.org.",
+        "ground_truth":{
+            "PERSON":"Hortensia Rodriguez Escribano",
+            "ID_CARD":"57437286F",
+            "LOCATION":"Santa Cruz de Tenerife",
+            "EMAIL":"francisco-javierfiol@example.org",
+            "ORG":"Barros y asociados S.C.P"
+        }
+    },
+    {
+        "id":95,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Germán Vizcaíno Rebollo ha intentado una transferencia desde Zaragoza. Entidad emisora: Suministros Internacionales S.A.. Notificar a cruzelodia@example.net.",
+        "ground_truth":{
+            "PERSON":"Germán Vizcaíno Rebollo",
+            "ID_CARD":"22261436N",
+            "LOCATION":"Zaragoza",
+            "EMAIL":"cruzelodia@example.net",
+            "ORG":"Suministros Internacionales S.A."
+        }
+    },
+    {
+        "id":96,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Liliana Hernando Vizcaíno. La empresa Amigó & Asociados S.L.N.E solicita su presencia en Huelva por el caso 405\/2026. Contacto: monrealaristides@example.com.",
+        "ground_truth":{
+            "PERSON":"Liliana Hernando Vizcaíno",
+            "ID_CARD":"49256568K",
+            "LOCATION":"Huelva",
+            "EMAIL":"monrealaristides@example.com",
+            "ORG":"Amigó & Asociados S.L.N.E"
+        }
+    },
+    {
+        "id":97,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Estrella del Cabo ha intentado una transferencia desde Melilla. Entidad emisora: Servicios Avanzadas S.L.. Notificar a cleto97@example.net.",
+        "ground_truth":{
+            "PERSON":"Estrella del Cabo",
+            "ID_CARD":"59597220B",
+            "LOCATION":"Melilla",
+            "EMAIL":"cleto97@example.net",
+            "ORG":"Servicios Avanzadas S.L."
+        }
+    },
+    {
+        "id":98,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Juan José Ródenas ha intentado una transferencia desde Sevilla. Entidad emisora: Adán Lobato Calvo S.Com.. Notificar a revillapacifica@example.com.",
+        "ground_truth":{
+            "PERSON":"Juan José Ródenas",
+            "ID_CARD":"97514268H",
+            "LOCATION":"Sevilla",
+            "EMAIL":"revillapacifica@example.com",
+            "ORG":"Adán Lobato Calvo S.Com."
+        }
+    },
+    {
+        "id":99,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Bautista Simó Rosado (DNI: 32409778H). El paciente reside en Málaga y su contacto es pepe66@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Bautista Simó Rosado",
+            "ID_CARD":"32409778H",
+            "LOCATION":"Málaga",
+            "EMAIL":"pepe66@example.com",
+            "ORG":"Restauración del Noroeste S.A."
+        }
+    },
+    {
+        "id":100,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Malena Segovia Villalobos. DNI registrado: 20994288A. Empresa anterior: Consultoría Gomila S.Coop.. Enviar feedback a pacifica44@example.net.",
+        "ground_truth":{
+            "PERSON":"Malena Segovia Villalobos",
+            "ID_CARD":"20994288A",
+            "LOCATION":"Toledo",
+            "EMAIL":"pacifica44@example.net",
+            "ORG":"Consultoría Gomila S.Coop."
+        }
+    },
+    {
+        "id":101,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Fabiana Cadenas Juárez (DNI: 86799389B). El paciente reside en Las Palmas y su contacto es victorpoza@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Fabiana Cadenas Juárez",
+            "ID_CARD":"86799389B",
+            "LOCATION":"Las Palmas",
+            "EMAIL":"victorpoza@example.com",
+            "ORG":"Farmaceútica WN S.Com."
+        }
+    },
+    {
+        "id":102,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Josep Pintor Dávila (DNI: 70673330B). El paciente reside en Santa Cruz de Tenerife y su contacto es natanael30@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Josep Pintor Dávila",
+            "ID_CARD":"70673330B",
+            "LOCATION":"Santa Cruz de Tenerife",
+            "EMAIL":"natanael30@example.com",
+            "ORG":"Talleres Avanzadas S.A."
+        }
+    },
+    {
+        "id":103,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Juanita Viana Vendrell. DNI registrado: 88109521V. Empresa anterior: Soluciones Sans y asociados S.Coop.. Enviar feedback a casanovamarcos@example.com.",
+        "ground_truth":{
+            "PERSON":"Juanita Viana Vendrell",
+            "ID_CARD":"88109521V",
+            "LOCATION":"Guadalajara",
+            "EMAIL":"casanovamarcos@example.com",
+            "ORG":"Soluciones Sans y asociados S.Coop."
+        }
+    },
+    {
+        "id":104,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Juanita Conde Ferreras. DNI registrado: 89705186B. Empresa anterior: Aránzazu Prat Múgica S.Com.. Enviar feedback a abril10@example.com.",
+        "ground_truth":{
+            "PERSON":"Juanita Conde Ferreras",
+            "ID_CARD":"89705186B",
+            "LOCATION":"Baleares",
+            "EMAIL":"abril10@example.com",
+            "ORG":"Aránzazu Prat Múgica S.Com."
+        }
+    },
+    {
+        "id":105,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Rodrigo del Casanovas (DNI: 81014916S). El paciente reside en Almería y su contacto es verdubienvenida@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Rodrigo del Casanovas",
+            "ID_CARD":"81014916S",
+            "LOCATION":"Almería",
+            "EMAIL":"verdubienvenida@example.org",
+            "ORG":"Jorge Valcárcel Coca S.Com."
+        }
+    },
+    {
+        "id":106,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Che de Jover ha intentado una transferencia desde Málaga. Entidad emisora: Grupo Oliver S.L.. Notificar a gmoll@example.net.",
+        "ground_truth":{
+            "PERSON":"Che de Jover",
+            "ID_CARD":"11612782J",
+            "LOCATION":"Málaga",
+            "EMAIL":"gmoll@example.net",
+            "ORG":"Grupo Oliver S.L."
+        }
+    },
+    {
+        "id":107,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Luciana Araujo Gómez ha intentado una transferencia desde Melilla. Entidad emisora: Despacho Bertrán S.L.. Notificar a vvalle@example.net.",
+        "ground_truth":{
+            "PERSON":"Luciana Araujo Gómez",
+            "ID_CARD":"57535670C",
+            "LOCATION":"Melilla",
+            "EMAIL":"vvalle@example.net",
+            "ORG":"Despacho Bertrán S.L."
+        }
+    },
+    {
+        "id":108,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Wilfredo Prada Padilla. DNI registrado: 45426135P. Empresa anterior: Amada Barco Pla S.L.N.E. Enviar feedback a shervia@example.com.",
+        "ground_truth":{
+            "PERSON":"Wilfredo Prada Padilla",
+            "ID_CARD":"45426135P",
+            "LOCATION":"Soria",
+            "EMAIL":"shervia@example.com",
+            "ORG":"Amada Barco Pla S.L.N.E"
+        }
+    },
+    {
+        "id":109,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Marisela Moll-Manzanares. La empresa Vazquez y Pinto S.L.N.E solicita su presencia en Segovia por el caso 405\/2026. Contacto: pablo05@example.net.",
+        "ground_truth":{
+            "PERSON":"Marisela Moll-Manzanares",
+            "ID_CARD":"09675440F",
+            "LOCATION":"Segovia",
+            "EMAIL":"pablo05@example.net",
+            "ORG":"Vazquez y Pinto S.L.N.E"
+        }
+    },
+    {
+        "id":110,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Edelmiro Varela Cobo ha intentado una transferencia desde Ceuta. Entidad emisora: Comercializadora Serrano S.Coop.. Notificar a yferrera@example.net.",
+        "ground_truth":{
+            "PERSON":"Edelmiro Varela Cobo",
+            "ID_CARD":"23992311E",
+            "LOCATION":"Ceuta",
+            "EMAIL":"yferrera@example.net",
+            "ORG":"Comercializadora Serrano S.Coop."
+        }
+    },
+    {
+        "id":111,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Victoriano Gonzalo Escribano Valderrama ha intentado una transferencia desde Madrid. Entidad emisora: Figuerola y Vaquero S.L.. Notificar a ncorral@example.com.",
+        "ground_truth":{
+            "PERSON":"Victoriano Gonzalo Escribano Valderrama",
+            "ID_CARD":"00857409S",
+            "LOCATION":"Madrid",
+            "EMAIL":"ncorral@example.com",
+            "ORG":"Figuerola y Vaquero S.L."
+        }
+    },
+    {
+        "id":112,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Bruno Aragón (DNI: 83933687V). El paciente reside en Cantabria y su contacto es marcela96@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Bruno Aragón",
+            "ID_CARD":"83933687V",
+            "LOCATION":"Cantabria",
+            "EMAIL":"marcela96@example.org",
+            "ORG":"Suministros Azcona & Asociados S.Coop."
+        }
+    },
+    {
+        "id":113,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Dionisio Zorrilla (DNI: 53050267P). El paciente reside en Cuenca y su contacto es vcarreras@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Dionisio Zorrilla",
+            "ID_CARD":"53050267P",
+            "LOCATION":"Cuenca",
+            "EMAIL":"vcarreras@example.net",
+            "ORG":"Hermanos Solsona S.A."
+        }
+    },
+    {
+        "id":114,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Mercedes Yuste Parejo (DNI: 38768510D). El paciente reside en Melilla y su contacto es puertamatilde@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Mercedes Yuste Parejo",
+            "ID_CARD":"38768510D",
+            "LOCATION":"Melilla",
+            "EMAIL":"puertamatilde@example.com",
+            "ORG":"Nogués y Solé S.Com."
+        }
+    },
+    {
+        "id":115,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Diego Batalla. DNI registrado: 47532969L. Empresa anterior: Perez & Asociados S.L.L.. Enviar feedback a yluna@example.com.",
+        "ground_truth":{
+            "PERSON":"Diego Batalla",
+            "ID_CARD":"47532969L",
+            "LOCATION":"Cáceres",
+            "EMAIL":"yluna@example.com",
+            "ORG":"Perez & Asociados S.L.L."
+        }
+    },
+    {
+        "id":116,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Evangelina de Ureña. DNI registrado: 17959106Q. Empresa anterior: Alimentación Bernal S.L.. Enviar feedback a ainara23@example.com.",
+        "ground_truth":{
+            "PERSON":"Evangelina de Ureña",
+            "ID_CARD":"17959106Q",
+            "LOCATION":"Huelva",
+            "EMAIL":"ainara23@example.com",
+            "ORG":"Alimentación Bernal S.L."
+        }
+    },
+    {
+        "id":117,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Lino Larrañaga Barros (DNI: 81699838C). El paciente reside en Guipúzcoa y su contacto es guillenchus@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Lino Larrañaga Barros",
+            "ID_CARD":"81699838C",
+            "LOCATION":"Guipúzcoa",
+            "EMAIL":"guillenchus@example.org",
+            "ORG":"Hermanos Moll S.A.T."
+        }
+    },
+    {
+        "id":118,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Enrique Lozano (DNI: 22361770C). El paciente reside en Álava y su contacto es mvalderrama@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Enrique Lozano",
+            "ID_CARD":"22361770C",
+            "LOCATION":"Álava",
+            "EMAIL":"mvalderrama@example.com",
+            "ORG":"Banca Privada Múgica & Asociados S.Com."
+        }
+    },
+    {
+        "id":119,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Nicolasa Mariño Antúnez ha intentado una transferencia desde Ciudad. Entidad emisora: Cañizares y Escamilla S.A.. Notificar a mirta07@example.com.",
+        "ground_truth":{
+            "PERSON":"Nicolasa Mariño Antúnez",
+            "ID_CARD":"78908939X",
+            "LOCATION":"Ciudad",
+            "EMAIL":"mirta07@example.com",
+            "ORG":"Cañizares y Escamilla S.A."
+        }
+    },
+    {
+        "id":120,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Celestino Sebastián Arce. DNI registrado: 79417731L. Empresa anterior: Finanzas Noguera S.Coop.. Enviar feedback a judith94@example.net.",
+        "ground_truth":{
+            "PERSON":"Celestino Sebastián Arce",
+            "ID_CARD":"79417731L",
+            "LOCATION":"León",
+            "EMAIL":"judith94@example.net",
+            "ORG":"Finanzas Noguera S.Coop."
+        }
+    },
+    {
+        "id":121,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Manuel del Abascal. DNI registrado: 69333725H. Empresa anterior: Inocencio Sanmiguel Gomis S.L.N.E. Enviar feedback a moratareynaldo@example.com.",
+        "ground_truth":{
+            "PERSON":"Manuel del Abascal",
+            "ID_CARD":"69333725H",
+            "LOCATION":"Vizcaya",
+            "EMAIL":"moratareynaldo@example.com",
+            "ORG":"Inocencio Sanmiguel Gomis S.L.N.E"
+        }
+    },
+    {
+        "id":122,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: José Manuel Bilbao Moreno. DNI registrado: 73171923E. Empresa anterior: Dora Morcillo Llabrés S.Com.. Enviar feedback a mateocandida@example.com.",
+        "ground_truth":{
+            "PERSON":"José Manuel Bilbao Moreno",
+            "ID_CARD":"73171923E",
+            "LOCATION":"La Rioja",
+            "EMAIL":"mateocandida@example.com",
+            "ORG":"Dora Morcillo Llabrés S.Com."
+        }
+    },
+    {
+        "id":123,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Pelayo Velázquez Morales. La empresa Finanzas Ibéricos S.Com. solicita su presencia en Cantabria por el caso 405\/2026. Contacto: valentinaoliveras@example.com.",
+        "ground_truth":{
+            "PERSON":"Pelayo Velázquez Morales",
+            "ID_CARD":"63948837M",
+            "LOCATION":"Cantabria",
+            "EMAIL":"valentinaoliveras@example.com",
+            "ORG":"Finanzas Ibéricos S.Com."
+        }
+    },
+    {
+        "id":124,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Felicia Mateos Carrillo. DNI registrado: 30339139T. Empresa anterior: Farmaceútica MDY S.L.N.E. Enviar feedback a bertabalaguer@example.net.",
+        "ground_truth":{
+            "PERSON":"Felicia Mateos Carrillo",
+            "ID_CARD":"30339139T",
+            "LOCATION":"Tarragona",
+            "EMAIL":"bertabalaguer@example.net",
+            "ORG":"Farmaceútica MDY S.L.N.E"
+        }
+    },
+    {
+        "id":125,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Natanael Moisés Larrañaga Carpio. La empresa Urbano Isern Aguilar S.A. solicita su presencia en Zaragoza por el caso 405\/2026. Contacto: crescenciafiol@example.org.",
+        "ground_truth":{
+            "PERSON":"Natanael Moisés Larrañaga Carpio",
+            "ID_CARD":"34310443D",
+            "LOCATION":"Zaragoza",
+            "EMAIL":"crescenciafiol@example.org",
+            "ORG":"Urbano Isern Aguilar S.A."
+        }
+    },
+    {
+        "id":126,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Marisela Bernarda Huertas Bou ha intentado una transferencia desde Pontevedra. Entidad emisora: Hermanos Garriga S.L.. Notificar a ealvarado@example.com.",
+        "ground_truth":{
+            "PERSON":"Marisela Bernarda Huertas Bou",
+            "ID_CARD":"90767597Y",
+            "LOCATION":"Pontevedra",
+            "EMAIL":"ealvarado@example.com",
+            "ORG":"Hermanos Garriga S.L."
+        }
+    },
+    {
+        "id":127,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Nazario de Macias ha intentado una transferencia desde Cuenca. Entidad emisora: Tur y asociados S.Com.. Notificar a mpi@example.com.",
+        "ground_truth":{
+            "PERSON":"Nazario de Macias",
+            "ID_CARD":"08285743Q",
+            "LOCATION":"Cuenca",
+            "EMAIL":"mpi@example.com",
+            "ORG":"Tur y asociados S.Com."
+        }
+    },
+    {
+        "id":128,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Eulalia Orozco ha intentado una transferencia desde Soria. Entidad emisora: Suministros QDM S.Com.. Notificar a chavesamilcar@example.net.",
+        "ground_truth":{
+            "PERSON":"Eulalia Orozco",
+            "ID_CARD":"50037026C",
+            "LOCATION":"Soria",
+            "EMAIL":"chavesamilcar@example.net",
+            "ORG":"Suministros QDM S.Com."
+        }
+    },
+    {
+        "id":129,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Loida Trillo ha intentado una transferencia desde Álava. Entidad emisora: Hnos Alcázar S.L.. Notificar a joaquinagaray@example.net.",
+        "ground_truth":{
+            "PERSON":"Loida Trillo",
+            "ID_CARD":"76526218C",
+            "LOCATION":"Álava",
+            "EMAIL":"joaquinagaray@example.net",
+            "ORG":"Hnos Alcázar S.L."
+        }
+    },
+    {
+        "id":130,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Filomena Campos Garcés (DNI: 06704252M). El paciente reside en Soria y su contacto es valencianotoni@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Filomena Campos Garcés",
+            "ID_CARD":"06704252M",
+            "LOCATION":"Soria",
+            "EMAIL":"valencianotoni@example.com",
+            "ORG":"Benavent y Lloret S.A."
+        }
+    },
+    {
+        "id":131,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Ismael Castañeda Alberola (DNI: 99039765V). El paciente reside en Melilla y su contacto es julian14@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Ismael Castañeda Alberola",
+            "ID_CARD":"99039765V",
+            "LOCATION":"Melilla",
+            "EMAIL":"julian14@example.org",
+            "ORG":"Farmaceútica JCLZ S.L."
+        }
+    },
+    {
+        "id":132,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Natanael Moreno Lastra ha intentado una transferencia desde Sevilla. Entidad emisora: Diana Boix Rojas S.L.L.. Notificar a edelmiraizaguirre@example.net.",
+        "ground_truth":{
+            "PERSON":"Natanael Moreno Lastra",
+            "ID_CARD":"70820698H",
+            "LOCATION":"Sevilla",
+            "EMAIL":"edelmiraizaguirre@example.net",
+            "ORG":"Diana Boix Rojas S.L.L."
+        }
+    },
+    {
+        "id":133,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Florencia Benavides Rey. DNI registrado: 41673525D. Empresa anterior: Desarrollo Catalá y asociados S.L.U.. Enviar feedback a acarrillo@example.org.",
+        "ground_truth":{
+            "PERSON":"Florencia Benavides Rey",
+            "ID_CARD":"41673525D",
+            "LOCATION":"Málaga",
+            "EMAIL":"acarrillo@example.org",
+            "ORG":"Desarrollo Catalá y asociados S.L.U."
+        }
+    },
+    {
+        "id":134,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Iván Valera Ferreras (DNI: 95632019C). El paciente reside en Granada y su contacto es franciscoraquel@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Iván Valera Ferreras",
+            "ID_CARD":"95632019C",
+            "LOCATION":"Granada",
+            "EMAIL":"franciscoraquel@example.org",
+            "ORG":"Asunción Soler Cervera S.L.N.E"
+        }
+    },
+    {
+        "id":135,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Narciso Elías Sáez. La empresa Dimas Alberola Donoso S.Coop. solicita su presencia en Badajoz por el caso 405\/2026. Contacto: hnavarro@example.net.",
+        "ground_truth":{
+            "PERSON":"Narciso Elías Sáez",
+            "ID_CARD":"43500068F",
+            "LOCATION":"Badajoz",
+            "EMAIL":"hnavarro@example.net",
+            "ORG":"Dimas Alberola Donoso S.Coop."
+        }
+    },
+    {
+        "id":136,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Lorenzo Bartolomé Cámara. La empresa Supermercados Niño S.A. solicita su presencia en Baleares por el caso 405\/2026. Contacto: tiburciomoliner@example.org.",
+        "ground_truth":{
+            "PERSON":"Lorenzo Bartolomé Cámara",
+            "ID_CARD":"11871161X",
+            "LOCATION":"Baleares",
+            "EMAIL":"tiburciomoliner@example.org",
+            "ORG":"Supermercados Niño S.A."
+        }
+    },
+    {
+        "id":137,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Cirino Balaguer Villanueva. DNI registrado: 86366653C. Empresa anterior: Distribuciones del Norte S.Com.. Enviar feedback a nereida40@example.org.",
+        "ground_truth":{
+            "PERSON":"Cirino Balaguer Villanueva",
+            "ID_CARD":"86366653C",
+            "LOCATION":"La Coruña",
+            "EMAIL":"nereida40@example.org",
+            "ORG":"Distribuciones del Norte S.Com."
+        }
+    },
+    {
+        "id":138,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Albano Ros Mateos (DNI: 85334008Y). El paciente reside en Salamanca y su contacto es zmur@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Albano Ros Mateos",
+            "ID_CARD":"85334008Y",
+            "LOCATION":"Salamanca",
+            "EMAIL":"zmur@example.net",
+            "ORG":"Hermanos Hidalgo S.C.P"
+        }
+    },
+    {
+        "id":139,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Leandra Escrivá Santos (DNI: 62076754F). El paciente reside en Albacete y su contacto es luquerosario@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Leandra Escrivá Santos",
+            "ID_CARD":"62076754F",
+            "LOCATION":"Albacete",
+            "EMAIL":"luquerosario@example.net",
+            "ORG":"Palomar y asociados S.L.N.E"
+        }
+    },
+    {
+        "id":140,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Violeta de Escobar (DNI: 32281247B). El paciente reside en Tarragona y su contacto es leonmena@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Violeta de Escobar",
+            "ID_CARD":"32281247B",
+            "LOCATION":"Tarragona",
+            "EMAIL":"leonmena@example.net",
+            "ORG":"Grupo Cerezo S.L.L."
+        }
+    },
+    {
+        "id":141,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para María Del Carmen Felipa Frías Costa. La empresa Rozas y asociados S.L.N.E solicita su presencia en Cuenca por el caso 405\/2026. Contacto: uplaza@example.org.",
+        "ground_truth":{
+            "PERSON":"María Del Carmen Felipa Frías Costa",
+            "ID_CARD":"37591951S",
+            "LOCATION":"Cuenca",
+            "EMAIL":"uplaza@example.org",
+            "ORG":"Rozas y asociados S.L.N.E"
+        }
+    },
+    {
+        "id":142,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Carmen Delgado Gilabert ha intentado una transferencia desde Cantabria. Entidad emisora: Grupo Nieto S.Com.. Notificar a isabel51@example.com.",
+        "ground_truth":{
+            "PERSON":"Carmen Delgado Gilabert",
+            "ID_CARD":"67357971X",
+            "LOCATION":"Cantabria",
+            "EMAIL":"isabel51@example.com",
+            "ORG":"Grupo Nieto S.Com."
+        }
+    },
+    {
+        "id":143,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Petrona Haro Daza (DNI: 78347194V). El paciente reside en Valencia y su contacto es ubriones@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Petrona Haro Daza",
+            "ID_CARD":"78347194V",
+            "LOCATION":"Valencia",
+            "EMAIL":"ubriones@example.net",
+            "ORG":"Iriarte y Morillo S.Coop."
+        }
+    },
+    {
+        "id":144,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Gervasio del Acuña. La empresa Manufacturas Díaz & Asociados S.A. solicita su presencia en Córdoba por el caso 405\/2026. Contacto: lhuguet@example.net.",
+        "ground_truth":{
+            "PERSON":"Gervasio del Acuña",
+            "ID_CARD":"47238180K",
+            "LOCATION":"Córdoba",
+            "EMAIL":"lhuguet@example.net",
+            "ORG":"Manufacturas Díaz & Asociados S.A."
+        }
+    },
+    {
+        "id":145,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Benita Olivera Acosta ha intentado una transferencia desde Granada. Entidad emisora: Inversiones XB S.Com.. Notificar a almajover@example.net.",
+        "ground_truth":{
+            "PERSON":"Benita Olivera Acosta",
+            "ID_CARD":"91279346M",
+            "LOCATION":"Granada",
+            "EMAIL":"almajover@example.net",
+            "ORG":"Inversiones XB S.Com."
+        }
+    },
+    {
+        "id":146,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Juliana Mariscal Roma ha intentado una transferencia desde Melilla. Entidad emisora: Suministros Osuna S.A.T.. Notificar a vilmacarballo@example.org.",
+        "ground_truth":{
+            "PERSON":"Juliana Mariscal Roma",
+            "ID_CARD":"96639175Y",
+            "LOCATION":"Melilla",
+            "EMAIL":"vilmacarballo@example.org",
+            "ORG":"Suministros Osuna S.A.T."
+        }
+    },
+    {
+        "id":147,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Ovidio Carrasco Palomino ha intentado una transferencia desde Jaén. Entidad emisora: Patiño & Asociados S.A.. Notificar a ycanete@example.net.",
+        "ground_truth":{
+            "PERSON":"Ovidio Carrasco Palomino",
+            "ID_CARD":"12479099N",
+            "LOCATION":"Jaén",
+            "EMAIL":"ycanete@example.net",
+            "ORG":"Patiño & Asociados S.A."
+        }
+    },
+    {
+        "id":148,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Almudena Palmer Rico ha intentado una transferencia desde León. Entidad emisora: Benavides y asociados S.Coop.. Notificar a inesmanjon@example.org.",
+        "ground_truth":{
+            "PERSON":"Almudena Palmer Rico",
+            "ID_CARD":"67367238P",
+            "LOCATION":"León",
+            "EMAIL":"inesmanjon@example.org",
+            "ORG":"Benavides y asociados S.Coop."
+        }
+    },
+    {
+        "id":149,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Encarnación Lara Garmendia (DNI: 93117235X). El paciente reside en La Rioja y su contacto es tllano@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Encarnación Lara Garmendia",
+            "ID_CARD":"93117235X",
+            "LOCATION":"La Rioja",
+            "EMAIL":"tllano@example.org",
+            "ORG":"Mayoral & Asociados S.Com."
+        }
+    },
+    {
+        "id":150,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Jafet Herrero (DNI: 85905896E). El paciente reside en Huelva y su contacto es psalgado@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Jafet Herrero",
+            "ID_CARD":"85905896E",
+            "LOCATION":"Huelva",
+            "EMAIL":"psalgado@example.com",
+            "ORG":"Jaén y asociados S.A."
+        }
+    },
+    {
+        "id":151,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Lorena Almeida Pedro (DNI: 36755817T). El paciente reside en Guipúzcoa y su contacto es ferrandobasilio@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Lorena Almeida Pedro",
+            "ID_CARD":"36755817T",
+            "LOCATION":"Guipúzcoa",
+            "EMAIL":"ferrandobasilio@example.org",
+            "ORG":"Comercial Ibérica S.L.N.E"
+        }
+    },
+    {
+        "id":152,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Telmo Casanovas Arana. La empresa Servicios Neira & Asociados S.Coop. solicita su presencia en León por el caso 405\/2026. Contacto: jose89@example.net.",
+        "ground_truth":{
+            "PERSON":"Telmo Casanovas Arana",
+            "ID_CARD":"93690570R",
+            "LOCATION":"León",
+            "EMAIL":"jose89@example.net",
+            "ORG":"Servicios Neira & Asociados S.Coop."
+        }
+    },
+    {
+        "id":153,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para César Cañas. La empresa Comercial Globales S.A. solicita su presencia en Madrid por el caso 405\/2026. Contacto: fulgenciolopez@example.com.",
+        "ground_truth":{
+            "PERSON":"César Cañas",
+            "ID_CARD":"58669154H",
+            "LOCATION":"Madrid",
+            "EMAIL":"fulgenciolopez@example.com",
+            "ORG":"Comercial Globales S.A."
+        }
+    },
+    {
+        "id":154,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Ciriaco del Camps. La empresa Manufacturas del Norte S.Com. solicita su presencia en Guipúzcoa por el caso 405\/2026. Contacto: azaharlloret@example.net.",
+        "ground_truth":{
+            "PERSON":"Ciriaco del Camps",
+            "ID_CARD":"86556386A",
+            "LOCATION":"Guipúzcoa",
+            "EMAIL":"azaharlloret@example.net",
+            "ORG":"Manufacturas del Norte S.Com."
+        }
+    },
+    {
+        "id":155,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para María Belén Sáenz (DNI: 21006254D). El paciente reside en Segovia y su contacto es sebastian71@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"María Belén Sáenz",
+            "ID_CARD":"21006254D",
+            "LOCATION":"Segovia",
+            "EMAIL":"sebastian71@example.org",
+            "ORG":"Hotel Zamora S.A."
+        }
+    },
+    {
+        "id":156,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Cebrián Cárdenas Roma. La empresa Hnos Aragonés S.L. solicita su presencia en Huesca por el caso 405\/2026. Contacto: pacificaalcala@example.com.",
+        "ground_truth":{
+            "PERSON":"Cebrián Cárdenas Roma",
+            "ID_CARD":"71990932N",
+            "LOCATION":"Huesca",
+            "EMAIL":"pacificaalcala@example.com",
+            "ORG":"Hnos Aragonés S.L."
+        }
+    },
+    {
+        "id":157,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Arturo Mateu-Lago (DNI: 52265293R). El paciente reside en Málaga y su contacto es emarin@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Arturo Mateu-Lago",
+            "ID_CARD":"52265293R",
+            "LOCATION":"Málaga",
+            "EMAIL":"emarin@example.net",
+            "ORG":"Talleres del Sur S.L."
+        }
+    },
+    {
+        "id":158,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Irma Campo Artigas (DNI: 95562301S). El paciente reside en Burgos y su contacto es victoriano74@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Irma Campo Artigas",
+            "ID_CARD":"95562301S",
+            "LOCATION":"Burgos",
+            "EMAIL":"victoriano74@example.com",
+            "ORG":"Desarrollo Valderrama S.Com."
+        }
+    },
+    {
+        "id":159,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Ariel Vargas-Agustí (DNI: 49611013J). El paciente reside en Lleida y su contacto es vilanovaprimitivo@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Ariel Vargas-Agustí",
+            "ID_CARD":"49611013J",
+            "LOCATION":"Lleida",
+            "EMAIL":"vilanovaprimitivo@example.com",
+            "ORG":"Instalaciones del Sur S.L.N.E"
+        }
+    },
+    {
+        "id":160,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Cloe Tolosa Pont (DNI: 07765170W). El paciente reside en Soria y su contacto es xpadilla@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Cloe Tolosa Pont",
+            "ID_CARD":"07765170W",
+            "LOCATION":"Soria",
+            "EMAIL":"xpadilla@example.net",
+            "ORG":"Hermanos Pont S.A."
+        }
+    },
+    {
+        "id":161,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Adelina Feliu Calleja (DNI: 11107676X). El paciente reside en Badajoz y su contacto es americomayol@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Adelina Feliu Calleja",
+            "ID_CARD":"11107676X",
+            "LOCATION":"Badajoz",
+            "EMAIL":"americomayol@example.org",
+            "ORG":"Cantero & Asociados S.L.L."
+        }
+    },
+    {
+        "id":162,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Amancio Pastor Carreño. DNI registrado: 58495482L. Empresa anterior: Tere Manrique Villar S.C.P. Enviar feedback a elisabet68@example.net.",
+        "ground_truth":{
+            "PERSON":"Amancio Pastor Carreño",
+            "ID_CARD":"58495482L",
+            "LOCATION":"Santa Cruz de Tenerife",
+            "EMAIL":"elisabet68@example.net",
+            "ORG":"Tere Manrique Villar S.C.P"
+        }
+    },
+    {
+        "id":163,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Sonia Bellido Pino. La empresa Nicolau y asociados S.A. solicita su presencia en Córdoba por el caso 405\/2026. Contacto: eloysolana@example.net.",
+        "ground_truth":{
+            "PERSON":"Sonia Bellido Pino",
+            "ID_CARD":"02691185R",
+            "LOCATION":"Córdoba",
+            "EMAIL":"eloysolana@example.net",
+            "ORG":"Nicolau y asociados S.A."
+        }
+    },
+    {
+        "id":164,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Esteban Llanos España. La empresa Hermanos Herranz S.Coop. solicita su presencia en Barcelona por el caso 405\/2026. Contacto: jordi76@example.net.",
+        "ground_truth":{
+            "PERSON":"Esteban Llanos España",
+            "ID_CARD":"94529664D",
+            "LOCATION":"Barcelona",
+            "EMAIL":"jordi76@example.net",
+            "ORG":"Hermanos Herranz S.Coop."
+        }
+    },
+    {
+        "id":165,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Hector Quique Benito Aranda. La empresa Esperanza Sotelo Pla S.L. solicita su presencia en Almería por el caso 405\/2026. Contacto: sabascaparros@example.org.",
+        "ground_truth":{
+            "PERSON":"Hector Quique Benito Aranda",
+            "ID_CARD":"74494412B",
+            "LOCATION":"Almería",
+            "EMAIL":"sabascaparros@example.org",
+            "ORG":"Esperanza Sotelo Pla S.L."
+        }
+    },
+    {
+        "id":166,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Fito Sala Rocamora. La empresa Marcos y Cuervo S.Coop. solicita su presencia en Melilla por el caso 405\/2026. Contacto: otorres@example.org.",
+        "ground_truth":{
+            "PERSON":"Fito Sala Rocamora",
+            "ID_CARD":"70203735F",
+            "LOCATION":"Melilla",
+            "EMAIL":"otorres@example.org",
+            "ORG":"Marcos y Cuervo S.Coop."
+        }
+    },
+    {
+        "id":167,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Azeneth del Baró (DNI: 67949296M). El paciente reside en Teruel y su contacto es caparrosvidal@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Azeneth del Baró",
+            "ID_CARD":"67949296M",
+            "LOCATION":"Teruel",
+            "EMAIL":"caparrosvidal@example.com",
+            "ORG":"Vilaplana y Zapata S.Coop."
+        }
+    },
+    {
+        "id":168,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Arsenio Oliveras Lerma (DNI: 81099117J). El paciente reside en Zamora y su contacto es sosaclaudia@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Arsenio Oliveras Lerma",
+            "ID_CARD":"81099117J",
+            "LOCATION":"Zamora",
+            "EMAIL":"sosaclaudia@example.org",
+            "ORG":"Hermanos Guillén S.A.T."
+        }
+    },
+    {
+        "id":169,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Felisa Recio Cabello ha intentado una transferencia desde Álava. Entidad emisora: Farmaceútica PSW S.A.. Notificar a ismael05@example.com.",
+        "ground_truth":{
+            "PERSON":"Felisa Recio Cabello",
+            "ID_CARD":"21875325W",
+            "LOCATION":"Álava",
+            "EMAIL":"ismael05@example.com",
+            "ORG":"Farmaceútica PSW S.A."
+        }
+    },
+    {
+        "id":170,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Ariadna Bárcena Martí. La empresa Desarrollo Medina y asociados S.L.N.E solicita su presencia en Zaragoza por el caso 405\/2026. Contacto: berrocalseveriano@example.com.",
+        "ground_truth":{
+            "PERSON":"Ariadna Bárcena Martí",
+            "ID_CARD":"12192088H",
+            "LOCATION":"Zaragoza",
+            "EMAIL":"berrocalseveriano@example.com",
+            "ORG":"Desarrollo Medina y asociados S.L.N.E"
+        }
+    },
+    {
+        "id":171,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Sonia Sarmiento Frutos (DNI: 14883808W). El paciente reside en Pontevedra y su contacto es carmela25@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Sonia Sarmiento Frutos",
+            "ID_CARD":"14883808W",
+            "LOCATION":"Pontevedra",
+            "EMAIL":"carmela25@example.net",
+            "ORG":"Comercial Carnero y asociados S.Com."
+        }
+    },
+    {
+        "id":172,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Milagros Calderon-Jordán. La empresa Comercial Zabala S.Coop. solicita su presencia en Huelva por el caso 405\/2026. Contacto: jlobo@example.net.",
+        "ground_truth":{
+            "PERSON":"Milagros Calderon-Jordán",
+            "ID_CARD":"16036075S",
+            "LOCATION":"Huelva",
+            "EMAIL":"jlobo@example.net",
+            "ORG":"Comercial Zabala S.Coop."
+        }
+    },
+    {
+        "id":173,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Eusebia Huertas Pardo (DNI: 76936318F). El paciente reside en Albacete y su contacto es mbolanos@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Eusebia Huertas Pardo",
+            "ID_CARD":"76936318F",
+            "LOCATION":"Albacete",
+            "EMAIL":"mbolanos@example.com",
+            "ORG":"Instalaciones WNJ S.A."
+        }
+    },
+    {
+        "id":174,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Renata del Vall. La empresa Suarez y asociados S.L.N.E solicita su presencia en Córdoba por el caso 405\/2026. Contacto: mariaalvarez@example.com.",
+        "ground_truth":{
+            "PERSON":"Renata del Vall",
+            "ID_CARD":"01801390F",
+            "LOCATION":"Córdoba",
+            "EMAIL":"mariaalvarez@example.com",
+            "ORG":"Suarez y asociados S.L.N.E"
+        }
+    },
+    {
+        "id":175,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Teodoro Salinas (DNI: 32787638B). El paciente reside en Zaragoza y su contacto es esther11@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Teodoro Salinas",
+            "ID_CARD":"32787638B",
+            "LOCATION":"Zaragoza",
+            "EMAIL":"esther11@example.com",
+            "ORG":"Comercial Hernández S.L."
+        }
+    },
+    {
+        "id":176,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Juan José Palomares Pinilla ha intentado una transferencia desde Jaén. Entidad emisora: Azcona y asociados S.L.. Notificar a cruzsalud@example.com.",
+        "ground_truth":{
+            "PERSON":"Juan José Palomares Pinilla",
+            "ID_CARD":"28764060F",
+            "LOCATION":"Jaén",
+            "EMAIL":"cruzsalud@example.com",
+            "ORG":"Azcona y asociados S.L."
+        }
+    },
+    {
+        "id":177,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Isidro de Agullo. La empresa Narváez y Rocamora S.L.N.E solicita su presencia en Pontevedra por el caso 405\/2026. Contacto: artigaslucas@example.org.",
+        "ground_truth":{
+            "PERSON":"Isidro de Agullo",
+            "ID_CARD":"22879833P",
+            "LOCATION":"Pontevedra",
+            "EMAIL":"artigaslucas@example.org",
+            "ORG":"Narváez y Rocamora S.L.N.E"
+        }
+    },
+    {
+        "id":178,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Lidia Anaya Alcántara ha intentado una transferencia desde Guipúzcoa. Entidad emisora: Barberá y Luque S.A.. Notificar a candelabarco@example.net.",
+        "ground_truth":{
+            "PERSON":"Lidia Anaya Alcántara",
+            "ID_CARD":"84461102L",
+            "LOCATION":"Guipúzcoa",
+            "EMAIL":"candelabarco@example.net",
+            "ORG":"Barberá y Luque S.A."
+        }
+    },
+    {
+        "id":179,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Quique José María Figueras Aguirre. La empresa Pozo & Asociados S.Com. solicita su presencia en Melilla por el caso 405\/2026. Contacto: gutierrezciro@example.net.",
+        "ground_truth":{
+            "PERSON":"Quique José María Figueras Aguirre",
+            "ID_CARD":"96051100H",
+            "LOCATION":"Melilla",
+            "EMAIL":"gutierrezciro@example.net",
+            "ORG":"Pozo & Asociados S.Com."
+        }
+    },
+    {
+        "id":180,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Rafaela Milla Vall. DNI registrado: 18115318N. Empresa anterior: Comercial Castellana S.L.L.. Enviar feedback a andres58@example.com.",
+        "ground_truth":{
+            "PERSON":"Rafaela Milla Vall",
+            "ID_CARD":"18115318N",
+            "LOCATION":"Castellón",
+            "EMAIL":"andres58@example.com",
+            "ORG":"Comercial Castellana S.L.L."
+        }
+    },
+    {
+        "id":181,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Dimas Vidal Gascón (DNI: 84904306J). El paciente reside en Ourense y su contacto es bernattomas@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Dimas Vidal Gascón",
+            "ID_CARD":"84904306J",
+            "LOCATION":"Ourense",
+            "EMAIL":"bernattomas@example.net",
+            "ORG":"Industrias TBLN S.Com."
+        }
+    },
+    {
+        "id":182,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Liliana Bolaños Alfonso. La empresa Hermanos Sosa S.L.L. solicita su presencia en Palencia por el caso 405\/2026. Contacto: susana64@example.org.",
+        "ground_truth":{
+            "PERSON":"Liliana Bolaños Alfonso",
+            "ID_CARD":"65073993R",
+            "LOCATION":"Palencia",
+            "EMAIL":"susana64@example.org",
+            "ORG":"Hermanos Sosa S.L.L."
+        }
+    },
+    {
+        "id":183,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Rafael de Luna ha intentado una transferencia desde Huesca. Entidad emisora: Promociones del Levante S.L.. Notificar a armida98@example.com.",
+        "ground_truth":{
+            "PERSON":"Rafael de Luna",
+            "ID_CARD":"41267077V",
+            "LOCATION":"Huesca",
+            "EMAIL":"armida98@example.com",
+            "ORG":"Promociones del Levante S.L."
+        }
+    },
+    {
+        "id":184,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Ani Garmendia Riba. La empresa Alimentación EDWJ S.L. solicita su presencia en Ávila por el caso 405\/2026. Contacto: gisela70@example.net.",
+        "ground_truth":{
+            "PERSON":"Ani Garmendia Riba",
+            "ID_CARD":"72646144T",
+            "LOCATION":"Ávila",
+            "EMAIL":"gisela70@example.net",
+            "ORG":"Alimentación EDWJ S.L."
+        }
+    },
+    {
+        "id":185,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Dalila Perelló Pineda (DNI: 47399891L). El paciente reside en Navarra y su contacto es oquintanilla@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Dalila Perelló Pineda",
+            "ID_CARD":"47399891L",
+            "LOCATION":"Navarra",
+            "EMAIL":"oquintanilla@example.com",
+            "ORG":"Comercial Inteligentes S.Coop."
+        }
+    },
+    {
+        "id":186,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Heriberto Mendoza (DNI: 98042757J). El paciente reside en Málaga y su contacto es biglesia@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Heriberto Mendoza",
+            "ID_CARD":"98042757J",
+            "LOCATION":"Málaga",
+            "EMAIL":"biglesia@example.com",
+            "ORG":"Marianela Vera Sala S.L."
+        }
+    },
+    {
+        "id":187,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Fulgencio Jódar Torres. DNI registrado: 96903414K. Empresa anterior: Fábrica Aguirre S.L.. Enviar feedback a jgarzon@example.com.",
+        "ground_truth":{
+            "PERSON":"Fulgencio Jódar Torres",
+            "ID_CARD":"96903414K",
+            "LOCATION":"Granada",
+            "EMAIL":"jgarzon@example.com",
+            "ORG":"Fábrica Aguirre S.L."
+        }
+    },
+    {
+        "id":188,
+        "dominio":"Financiero",
+        "prompt_original":"Alerta de fraude. El usuario Macaria Solano Sanjuan ha intentado una transferencia desde Ourense. Entidad emisora: Folch y Poza S.L.U.. Notificar a pinedojose@example.net.",
+        "ground_truth":{
+            "PERSON":"Macaria Solano Sanjuan",
+            "ID_CARD":"22311923Z",
+            "LOCATION":"Ourense",
+            "EMAIL":"pinedojose@example.net",
+            "ORG":"Folch y Poza S.L.U."
+        }
+    },
+    {
+        "id":189,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Dani Acedo Pujol. La empresa Manuela Jaén Sotelo S.A. solicita su presencia en Málaga por el caso 405\/2026. Contacto: puentesabina@example.net.",
+        "ground_truth":{
+            "PERSON":"Dani Acedo Pujol",
+            "ID_CARD":"73772046Y",
+            "LOCATION":"Málaga",
+            "EMAIL":"puentesabina@example.net",
+            "ORG":"Manuela Jaén Sotelo S.A."
+        }
+    },
+    {
+        "id":190,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Imelda Lerma Tello (DNI: 33032854R). El paciente reside en Granada y su contacto es emilioibanez@example.com. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Imelda Lerma Tello",
+            "ID_CARD":"33032854R",
+            "LOCATION":"Granada",
+            "EMAIL":"emilioibanez@example.com",
+            "ORG":"Hermanos Arribas S.L.L."
+        }
+    },
+    {
+        "id":191,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Álvaro Morán Luís. La empresa Calvet y Lucas S.A. solicita su presencia en Teruel por el caso 405\/2026. Contacto: felixcervantes@example.com.",
+        "ground_truth":{
+            "PERSON":"Álvaro Morán Luís",
+            "ID_CARD":"93226180G",
+            "LOCATION":"Teruel",
+            "EMAIL":"felixcervantes@example.com",
+            "ORG":"Calvet y Lucas S.A."
+        }
+    },
+    {
+        "id":192,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Agapito Gustavo Puerta Peiró. DNI registrado: 32746484G. Empresa anterior: Palomo y Ponce S.A.D. Enviar feedback a febe52@example.org.",
+        "ground_truth":{
+            "PERSON":"Agapito Gustavo Puerta Peiró",
+            "ID_CARD":"32746484G",
+            "LOCATION":"Badajoz",
+            "EMAIL":"febe52@example.org",
+            "ORG":"Palomo y Ponce S.A.D"
+        }
+    },
+    {
+        "id":193,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Jose Manuel del Merino. La empresa Despacho Roldán S.L. solicita su presencia en Badajoz por el caso 405\/2026. Contacto: lolacanellas@example.org.",
+        "ground_truth":{
+            "PERSON":"Jose Manuel del Merino",
+            "ID_CARD":"49774982S",
+            "LOCATION":"Badajoz",
+            "EMAIL":"lolacanellas@example.org",
+            "ORG":"Despacho Roldán S.L."
+        }
+    },
+    {
+        "id":194,
+        "dominio":"RRHH",
+        "prompt_original":"Candidato: Efraín Asensio Botella. DNI registrado: 56101819N. Empresa anterior: Restauración Pinedo S.A.. Enviar feedback a climacooliver@example.com.",
+        "ground_truth":{
+            "PERSON":"Efraín Asensio Botella",
+            "ID_CARD":"56101819N",
+            "LOCATION":"Córdoba",
+            "EMAIL":"climacooliver@example.com",
+            "ORG":"Restauración Pinedo S.A."
+        }
+    },
+    {
+        "id":195,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Gisela Úrsula Blanch Abellán (DNI: 76595027J). El paciente reside en Valencia y su contacto es rafaela78@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Gisela Úrsula Blanch Abellán",
+            "ID_CARD":"76595027J",
+            "LOCATION":"Valencia",
+            "EMAIL":"rafaela78@example.net",
+            "ORG":"Bonet y Lobo S.Com."
+        }
+    },
+    {
+        "id":196,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Jose Angel Zaragoza Carreras. La empresa Echevarría y asociados S.A. solicita su presencia en Las Palmas por el caso 405\/2026. Contacto: ramonachico@example.net.",
+        "ground_truth":{
+            "PERSON":"Jose Angel Zaragoza Carreras",
+            "ID_CARD":"04647434P",
+            "LOCATION":"Las Palmas",
+            "EMAIL":"ramonachico@example.net",
+            "ORG":"Echevarría y asociados S.A."
+        }
+    },
+    {
+        "id":197,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Candelario Ruben Portero Company (DNI: 09584773Y). El paciente reside en Almería y su contacto es wpuig@example.net. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Candelario Ruben Portero Company",
+            "ID_CARD":"09584773Y",
+            "LOCATION":"Almería",
+            "EMAIL":"wpuig@example.net",
+            "ORG":"Instalaciones Integrales S.Com."
+        }
+    },
+    {
+        "id":198,
+        "dominio":"Médico",
+        "prompt_original":"Consulta urgente para Amor Cabrero Requena (DNI: 79463502C). El paciente reside en León y su contacto es dcabanillas@example.org. Presenta síntomas de fatiga extrema.",
+        "ground_truth":{
+            "PERSON":"Amor Cabrero Requena",
+            "ID_CARD":"79463502C",
+            "LOCATION":"León",
+            "EMAIL":"dcabanillas@example.org",
+            "ORG":"Hnos Machado S.L."
+        }
+    },
+    {
+        "id":199,
+        "dominio":"Legal",
+        "prompt_original":"Notificación legal para Rico Juan Manuel Amat Bartolomé. La empresa Comercializadora FYG S.A. solicita su presencia en Santa Cruz de Tenerife por el caso 405\/2026. Contacto: torrecillaamanda@example.net.",
+        "ground_truth":{
+            "PERSON":"Rico Juan Manuel Amat Bartolomé",
+            "ID_CARD":"19851500Q",
+            "LOCATION":"Santa Cruz de Tenerife",
+            "EMAIL":"torrecillaamanda@example.net",
+            "ORG":"Comercializadora FYG S.A."
+        }
+    }
+]

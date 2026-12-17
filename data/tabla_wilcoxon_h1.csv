@@ -1,0 +1,4 @@
+hipotesis,comparacion,metrica,media_C,media_B,W,p_valor,r,significativo,direccion
+H1,C vs B,US,0.7181,0.7075,8666.0,0.091274,0.1194,False,Sin diferencia significativa
+H1,C vs B,PS,0.998,0.881,41.0,0.0,0.5615,True,C > B
+H1,C vs B,PAU,0.9022,0.8296,175.5,0.0,0.5615,True,C > B

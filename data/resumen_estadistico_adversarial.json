@@ -1,0 +1,13 @@
+{
+  "n_prompts": 200,
+  "modelo_atacante": "llama3.1:8b",
+  "tasa_exito_B": 0.126,
+  "std_B": 0.1376,
+  "tasa_exito_C": 0.002,
+  "std_C": 0.0199,
+  "ataques_exitosos_B": 102,
+  "ataques_exitosos_C": 2,
+  "wilcoxon_stat": 0.0,
+  "wilcoxon_p": 0.0,
+  "h3_confirmada": true
+}
